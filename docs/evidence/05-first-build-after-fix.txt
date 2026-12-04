@@ -1,0 +1,1246 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< pt.psoft.g1:psoft-g1 >------------------------
+[INFO] Building psoft-g1 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.3.2/maven-clean-plugin-3.3.2.pom
+Progress (1): 798 B
+Progress (1): 847 B
+Progress (1): 2.3 kB
+Progress (1): 5.0 kB
+Progress (1): 5.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.3.2/maven-clean-plugin-3.3.2.pom (5.3 kB at 14 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/40/maven-plugins-40.pom
+Progress (1): 773 B
+Progress (1): 843 B
+Progress (1): 2.4 kB
+Progress (1): 4.9 kB
+Progress (1): 6.6 kB
+Progress (1): 8.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/40/maven-plugins-40.pom (8.1 kB at 162 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/40/maven-parent-40.pom
+Progress (1): 727 B
+Progress (1): 771 B
+Progress (1): 2.0 kB
+Progress (1): 5.7 kB
+Progress (1): 8.8 kB
+Progress (1): 13 kB 
+Progress (1): 18 kB
+Progress (1): 21 kB
+Progress (1): 25 kB
+Progress (1): 27 kB
+Progress (1): 28 kB
+Progress (1): 31 kB
+Progress (1): 35 kB
+Progress (1): 36 kB
+Progress (1): 40 kB
+Progress (1): 42 kB
+Progress (1): 45 kB
+Progress (1): 49 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/40/maven-parent-40.pom (49 kB at 1.0 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/3.1.2/maven-surefire-plugin-3.1.2.pom
+Progress (1): 832 B
+Progress (1): 897 B
+Progress (1): 3.0 kB
+Progress (1): 5.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/3.1.2/maven-surefire-plugin-3.1.2.pom (5.5 kB at 140 kB/s)
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ psoft-g1 ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.0/plexus-utils-4.0.0.pom
+Progress (1): 724 B
+Progress (1): 847 B
+Progress (1): 2.4 kB
+Progress (1): 4.7 kB
+Progress (1): 8.3 kB
+Progress (1): 8.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.0/plexus-utils-4.0.0.pom (8.7 kB at 184 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/13/plexus-13.pom
+Progress (1): 693 B
+Progress (1): 789 B
+Progress (1): 2.8 kB
+Progress (1): 6.6 kB
+Progress (1): 8.3 kB
+Progress (1): 10 kB 
+Progress (1): 13 kB
+Progress (1): 16 kB
+Progress (1): 19 kB
+Progress (1): 23 kB
+Progress (1): 26 kB
+Progress (1): 27 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/13/plexus-13.pom (27 kB at 595 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.0/plexus-utils-4.0.0.jar
+Progress (1): 0.5/192 kB
+Progress (1): 1.9/192 kB
+Progress (1): 3.3/192 kB
+Progress (1): 4.7/192 kB
+Progress (1): 6.0/192 kB
+Progress (1): 7.4/192 kB
+Progress (1): 8.2/192 kB
+Progress (1): 9.6/192 kB
+Progress (1): 11/192 kB 
+Progress (1): 12/192 kB
+Progress (1): 14/192 kB
+Progress (1): 15/192 kB
+Progress (1): 16/192 kB
+Progress (1): 21/192 kB
+Progress (1): 25/192 kB
+Progress (1): 29/192 kB
+Progress (1): 33/192 kB
+Progress (1): 37/192 kB
+Progress (1): 41/192 kB
+Progress (1): 46/192 kB
+Progress (1): 49/192 kB
+Progress (1): 53/192 kB
+Progress (1): 58/192 kB
+Progress (1): 62/192 kB
+Progress (1): 66/192 kB
+Progress (1): 70/192 kB
+Progress (1): 75/192 kB
+Progress (1): 79/192 kB
+Progress (1): 83/192 kB
+Progress (1): 87/192 kB
+Progress (1): 91/192 kB
+Progress (1): 96/192 kB
+Progress (1): 98/192 kB
+Progress (1): 103/192 kB
+Progress (1): 107/192 kB
+Progress (1): 111/192 kB
+Progress (1): 115/192 kB
+Progress (1): 119/192 kB
+Progress (1): 124/192 kB
+Progress (1): 128/192 kB
+Progress (1): 132/192 kB
+Progress (1): 136/192 kB
+Progress (1): 139/192 kB
+Progress (1): 143/192 kB
+Progress (1): 148/192 kB
+Progress (1): 152/192 kB
+Progress (1): 156/192 kB
+Progress (1): 160/192 kB
+Progress (1): 165/192 kB
+Progress (1): 169/192 kB
+Progress (1): 173/192 kB
+Progress (1): 177/192 kB
+Progress (1): 182/192 kB
+Progress (1): 192 kB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.0/plexus-utils-4.0.0.jar (192 kB at 2.3 MB/s)
+[INFO] Deleting D:\University\ODSOFT\project\base-project\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ psoft-g1 ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 10 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ psoft-g1 ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 144 source files with javac [debug release 17] to target\classes
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/readermanagement/services/ReaderMapper.java:[26,28] Unmapped target properties: "enabled, authorities".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/readermanagement/services/ReaderMapper.java:[30,35] Unmapped target properties: "gdprConsent, marketingConsent, thirdPartySharingConsent, photoURI".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/usermanagement/services/EditUserMapper.java:[48,30] Unmapped target property: "enabled".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/usermanagement/services/EditUserMapper.java:[53,30] Unmapped target property: "enabled".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/readermanagement/api/ReaderViewMapper.java:[38,37] Unmapped target property: "quote".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/readermanagement/api/ReaderViewMapper.java:[41,38] Unmapped target properties: "email, fullName". Mapping from Collection element "ReaderDetails readerDetails" to "ReaderView readerView".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/readermanagement/api/ReaderViewMapper.java:[44,37] Unmapped target properties: "email, fullName". Mapping from property "ReaderDetails readerDetails" to "ReaderView readerView".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/configuration/SecurityConfig.java:[110,13] authorizeHttpRequests() in org.springframework.security.config.annotation.web.builders.HttpSecurity has been deprecated and marked for removal
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/configuration/SecurityConfig.java:[174,17] and() in org.springframework.security.config.annotation.web.configurers.AuthorizeHttpRequestsConfigurer.AuthorizationManagerRequestMatcherRegistry has been deprecated and marked for removal
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/configuration/SecurityConfig.java:[174,60] oauth2ResourceServer() in org.springframework.security.config.annotation.web.builders.HttpSecurity has been deprecated and marked for removal
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/configuration/SecurityConfig.java:[174,83] jwt() in org.springframework.security.config.annotation.web.configurers.oauth2.server.resource.OAuth2ResourceServerConfigurer has been deprecated and marked for removal
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ psoft-g1 ---
+[INFO] Copying 2 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ psoft-g1 ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 23 source files with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.1.2:test (default-test) @ psoft-g1 ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.1.2/maven-surefire-common-3.1.2.pom
+Progress (1): 834 B
+Progress (1): 3.3 kB
+Progress (1): 6.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.1.2/maven-surefire-common-3.1.2.pom (6.1 kB at 119 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.1.2/surefire-api-3.1.2.pom
+Progress (1): 842 B
+Progress (1): 2.7 kB
+Progress (1): 3.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.1.2/surefire-api-3.1.2.pom (3.5 kB at 91 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.1.2/surefire-logger-api-3.1.2.pom
+Progress (1): 833 B
+Progress (1): 2.3 kB
+Progress (1): 3.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.1.2/surefire-logger-api-3.1.2.pom (3.3 kB at 93 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.1.2/surefire-shared-utils-3.1.2.pom
+Progress (1): 1.1 kB
+Progress (1): 4.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.1.2/surefire-shared-utils-3.1.2.pom (4.1 kB at 101 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.1.2/surefire-extensions-api-3.1.2.pom
+Progress (1): 843 B
+Progress (1): 2.8 kB
+Progress (1): 3.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.1.2/surefire-extensions-api-3.1.2.pom (3.3 kB at 79 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.1.2/surefire-booter-3.1.2.pom
+Progress (1): 834 B
+Progress (1): 3.0 kB
+Progress (1): 4.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.1.2/surefire-booter-3.1.2.pom (4.5 kB at 117 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.1.2/surefire-extensions-spi-3.1.2.pom
+Progress (1): 861 B
+Progress (1): 1.8 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.1.2/surefire-extensions-spi-3.1.2.pom (1.8 kB at 37 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.1.1/maven-common-artifact-filters-3.1.1.pom
+Progress (1): 798 B
+Progress (1): 2.3 kB
+Progress (1): 5.7 kB
+Progress (1): 5.8 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.1.1/maven-common-artifact-filters-3.1.1.pom (5.8 kB at 157 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.2.5/maven-artifact-3.2.5.pom
+Progress (1): 843 B
+Progress (1): 2.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.2.5/maven-artifact-3.2.5.pom (2.3 kB at 63 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven/3.2.5/maven-3.2.5.pom
+Progress (1): 759 B
+Progress (1): 1.9 kB
+Progress (1): 3.4 kB
+Progress (1): 5.3 kB
+Progress (1): 11 kB 
+Progress (1): 15 kB
+Progress (1): 18 kB
+Progress (1): 21 kB
+Progress (1): 22 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven/3.2.5/maven-3.2.5.pom (22 kB at 605 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/25/maven-parent-25.pom
+Progress (1): 730 B
+Progress (1): 2.0 kB
+Progress (1): 6.0 kB
+Progress (1): 11 kB 
+Progress (1): 15 kB
+Progress (1): 19 kB
+Progress (1): 23 kB
+Progress (1): 24 kB
+Progress (1): 27 kB
+Progress (1): 30 kB
+Progress (1): 32 kB
+Progress (1): 37 kB
+Progress (1): 37 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/25/maven-parent-25.pom (37 kB at 1.0 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/15/apache-15.pom
+Progress (1): 754 B
+Progress (1): 2.1 kB
+Progress (1): 3.9 kB
+Progress (1): 7.9 kB
+Progress (1): 11 kB 
+Progress (1): 14 kB
+Progress (1): 15 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/15/apache-15.pom (15 kB at 423 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-core/3.2.5/maven-core-3.2.5.pom
+Progress (1): 794 B
+Progress (1): 2.2 kB
+Progress (1): 5.3 kB
+Progress (1): 8.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-core/3.2.5/maven-core-3.2.5.pom (8.1 kB at 230 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings/3.2.5/maven-settings-3.2.5.pom
+Progress (1): 823 B
+Progress (1): 2.2 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings/3.2.5/maven-settings-3.2.5.pom (2.2 kB at 50 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings-builder/3.2.5/maven-settings-builder-3.2.5.pom
+Progress (1): 823 B
+Progress (1): 2.6 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-settings-builder/3.2.5/maven-settings-builder-3.2.5.pom (2.6 kB at 76 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.21/plexus-interpolation-1.21.pom
+Progress (1): 1.3 kB
+Progress (1): 1.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.21/plexus-interpolation-1.21.pom (1.5 kB at 43 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-components/1.3.1/plexus-components-1.3.1.pom
+Progress (1): 1.3 kB
+Progress (1): 3.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-components/1.3.1/plexus-components-1.3.1.pom (3.1 kB at 99 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/3.2.5/maven-repository-metadata-3.2.5.pom
+Progress (1): 823 B
+Progress (1): 2.2 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/3.2.5/maven-repository-metadata-3.2.5.pom (2.2 kB at 53 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/3.2.5/maven-plugin-api-3.2.5.pom
+Progress (1): 816 B
+Progress (1): 2.5 kB
+Progress (1): 3.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/3.2.5/maven-plugin-api-3.2.5.pom (3.0 kB at 92 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.plexus/0.3.5/org.eclipse.sisu.plexus-0.3.5.pom
+Progress (1): 909 B
+Progress (1): 3.2 kB
+Progress (1): 4.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.plexus/0.3.5/org.eclipse.sisu.plexus-0.3.5.pom (4.3 kB at 119 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/sisu-plexus/0.3.5/sisu-plexus-0.3.5.pom
+Progress (1): 861 B
+Progress (1): 2.9 kB
+Progress (1): 5.2 kB
+Progress (1): 9.8 kB
+Progress (1): 11 kB 
+Progress (1): 14 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/sisu-plexus/0.3.5/sisu-plexus-0.3.5.pom (14 kB at 371 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/javax/annotation/javax.annotation-api/1.2/javax.annotation-api-1.2.pom
+Progress (1): 702 B
+Progress (1): 2.0 kB
+Progress (1): 3.5 kB
+Progress (1): 5.5 kB
+Progress (1): 8.7 kB
+Progress (1): 12 kB 
+Progress (1): 13 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/javax/annotation/javax.annotation-api/1.2/javax.annotation-api-1.2.pom (13 kB at 353 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/net/java/jvnet-parent/3/jvnet-parent-3.pom
+Progress (1): 838 B
+Progress (1): 2.5 kB
+Progress (1): 4.8 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/net/java/jvnet-parent/3/jvnet-parent-3.pom (4.8 kB at 141 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/javax/enterprise/cdi-api/1.2/cdi-api-1.2.pom
+Progress (1): 1.0 kB
+Progress (1): 3.3 kB
+Progress (1): 5.8 kB
+Progress (1): 6.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/javax/enterprise/cdi-api/1.2/cdi-api-1.2.pom (6.3 kB at 174 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jboss/weld/weld-parent/26/weld-parent-26.pom
+Progress (1): 1.0 kB
+Progress (1): 2.9 kB
+Progress (1): 6.3 kB
+Progress (1): 11 kB 
+Progress (1): 16 kB
+Progress (1): 19 kB
+Progress (1): 22 kB
+Progress (1): 26 kB
+Progress (1): 31 kB
+Progress (1): 32 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jboss/weld/weld-parent/26/weld-parent-26.pom (32 kB at 851 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.inject/0.3.5/org.eclipse.sisu.inject-0.3.5.pom
+Progress (1): 914 B
+Progress (1): 2.6 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.inject/0.3.5/org.eclipse.sisu.inject-0.3.5.pom (2.6 kB at 75 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/sisu-inject/0.3.5/sisu-inject-0.3.5.pom
+Progress (1): 860 B
+Progress (1): 2.8 kB
+Progress (1): 5.1 kB
+Progress (1): 9.6 kB
+Progress (1): 11 kB 
+Progress (1): 14 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/sisu-inject/0.3.5/sisu-inject-0.3.5.pom (14 kB at 412 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-classworlds/2.5.2/plexus-classworlds-2.5.2.pom
+Progress (1): 930 B
+Progress (1): 3.0 kB
+Progress (1): 6.0 kB
+Progress (1): 7.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-classworlds/2.5.2/plexus-classworlds-2.5.2.pom (7.3 kB at 236 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.2.5/maven-model-builder-3.2.5.pom
+Progress (1): 836 B
+Progress (1): 2.7 kB
+Progress (1): 3.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.2.5/maven-model-builder-3.2.5.pom (3.0 kB at 88 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-aether-provider/3.2.5/maven-aether-provider-3.2.5.pom
+Progress (1): 811 B
+Progress (1): 3.0 kB
+Progress (1): 4.2 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-aether-provider/3.2.5/maven-aether-provider-3.2.5.pom (4.2 kB at 121 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-spi/1.0.0.v20140518/aether-spi-1.0.0.v20140518.pom
+Progress (1): 934 B
+Progress (1): 2.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-spi/1.0.0.v20140518/aether-spi-1.0.0.v20140518.pom (2.1 kB at 57 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-impl/1.0.0.v20140518/aether-impl-1.0.0.v20140518.pom
+Progress (1): 922 B
+Progress (1): 3.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/aether/aether-impl/1.0.0.v20140518/aether-impl-1.0.0.v20140518.pom (3.5 kB at 87 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-guice/3.2.3/sisu-guice-3.2.3.pom
+Progress (1): 1.3 kB
+Progress (1): 3.8 kB
+Progress (1): 6.0 kB
+Progress (1): 9.7 kB
+Progress (1): 11 kB 
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/sisu-guice/3.2.3/sisu-guice-3.2.3.pom (11 kB at 280 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/inject/guice-parent/3.2.3/guice-parent-3.2.3.pom
+Progress (1): 892 B
+Progress (1): 2.8 kB
+Progress (1): 5.0 kB
+Progress (1): 7.3 kB
+Progress (1): 10.0 kB
+Progress (1): 13 kB  
+Progress (1): 13 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/sisu/inject/guice-parent/3.2.3/guice-parent-3.2.3.pom (13 kB at 374 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/forge/forge-parent/38/forge-parent-38.pom
+Progress (1): 812 B
+Progress (1): 2.5 kB
+Progress (1): 5.0 kB
+Progress (1): 8.7 kB
+Progress (1): 12 kB 
+Progress (1): 16 kB
+Progress (1): 19 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/forge/forge-parent/38/forge-parent-38.pom (19 kB at 535 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/aopalliance/aopalliance/1.0/aopalliance-1.0.pom
+Progress (1): 363 B
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/aopalliance/aopalliance/1.0/aopalliance-1.0.pom (363 B at 10 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/guava/16.0.1/guava-16.0.1.pom
+Progress (1): 956 B
+Progress (1): 2.8 kB
+Progress (1): 5.3 kB
+Progress (1): 6.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/guava/16.0.1/guava-16.0.1.pom (6.1 kB at 139 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/16.0.1/guava-parent-16.0.1.pom
+Progress (1): 1.1 kB
+Progress (1): 2.9 kB
+Progress (1): 6.3 kB
+Progress (1): 7.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/16.0.1/guava-parent-16.0.1.pom (7.3 kB at 183 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.12.0/commons-io-2.12.0.pom
+Progress (1): 770 B
+Progress (1): 2.1 kB
+Progress (1): 5.2 kB
+Progress (1): 7.9 kB
+Progress (1): 10 kB 
+Progress (1): 12 kB
+Progress (1): 15 kB
+Progress (1): 18 kB
+Progress (1): 20 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.12.0/commons-io-2.12.0.pom (20 kB at 535 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/57/commons-parent-57.pom
+Progress (1): 707 B
+Progress (1): 1.9 kB
+Progress (1): 3.1 kB
+Progress (1): 4.6 kB
+Progress (1): 6.5 kB
+Progress (1): 8.4 kB
+Progress (1): 10 kB 
+Progress (1): 12 kB
+Progress (1): 15 kB
+Progress (1): 17 kB
+Progress (1): 20 kB
+Progress (1): 23 kB
+Progress (1): 26 kB
+Progress (1): 29 kB
+Progress (1): 30 kB
+Progress (1): 34 kB
+Progress (1): 38 kB
+Progress (1): 42 kB
+Progress (1): 45 kB
+Progress (1): 47 kB
+Progress (1): 50 kB
+Progress (1): 53 kB
+Progress (1): 57 kB
+Progress (1): 59 kB
+Progress (1): 62 kB
+Progress (1): 65 kB
+Progress (1): 69 kB
+Progress (1): 75 kB
+Progress (1): 78 kB
+Progress (1): 80 kB
+Progress (1): 83 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/57/commons-parent-57.pom (83 kB at 2.1 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.1.2/maven-surefire-common-3.1.2.jar
+Progress (1): 7.4/306 kB
+Progress (1): 11/306 kB 
+Progress (1): 28/306 kB
+Progress (1): 44/306 kB
+Progress (1): 61/306 kB
+Progress (1): 77/306 kB
+Progress (1): 93/306 kB
+Progress (1): 110/306 kB
+Progress (1): 126/306 kB
+Progress (1): 142/306 kB
+Progress (1): 159/306 kB
+Progress (1): 175/306 kB
+Progress (1): 192/306 kB
+Progress (1): 208/306 kB
+Progress (1): 224/306 kB
+Progress (1): 241/306 kB
+Progress (1): 257/306 kB
+Progress (1): 273/306 kB
+Progress (1): 290/306 kB
+Progress (1): 306 kB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.1.2/maven-surefire-common-3.1.2.jar (306 kB at 5.3 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.1.2/surefire-api-3.1.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.1.2/surefire-logger-api-3.1.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.1.2/surefire-extensions-api-3.1.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.1.2/surefire-extensions-spi-3.1.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.1.2/surefire-booter-3.1.2.jar
+Progress (1): 7.7/14 kB
+Progress (1): 8.2/14 kB
+Progress (1): 14 kB    
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.1.2/surefire-logger-api-3.1.2.jar (14 kB at 324 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.1.1/maven-common-artifact-filters-3.1.1.jar
+Progress (1): 3.2/61 kB
+Progress (1): 11/61 kB 
+Progress (1): 28/61 kB
+Progress (1): 44/61 kB
+Progress (1): 61/61 kB
+Progress (1): 61 kB   
+Progress (2): 61 kB | 0.9/171 kB
+Progress (2): 61 kB | 2.3/171 kB
+Progress (2): 61 kB | 3.6/171 kB
+Progress (2): 61 kB | 5.0/171 kB
+Progress (2): 61 kB | 6.4/171 kB
+Progress (2): 61 kB | 7.7/171 kB
+Progress (2): 61 kB | 8.2/171 kB
+Progress (2): 61 kB | 9.6/171 kB
+Progress (2): 61 kB | 11/171 kB 
+Progress (2): 61 kB | 12/171 kB
+Progress (2): 61 kB | 14/171 kB
+Progress (2): 61 kB | 15/171 kB
+Progress (2): 61 kB | 16/171 kB
+Progress (2): 61 kB | 18/171 kB
+Progress (2): 61 kB | 19/171 kB
+Progress (2): 61 kB | 21/171 kB
+Progress (2): 61 kB | 22/171 kB
+Progress (2): 61 kB | 23/171 kB
+Progress (2): 61 kB | 25/171 kB
+Progress (3): 61 kB | 25/171 kB | 0.9/8.2 kB
+Progress (4): 61 kB | 25/171 kB | 0.9/8.2 kB | 0.9/118 kB
+Progress (5): 61 kB | 25/171 kB | 0.9/8.2 kB | 0.9/118 kB | 0.9/26 kB
+Progress (5): 61 kB | 26/171 kB | 0.9/8.2 kB | 0.9/118 kB | 0.9/26 kB
+Progress (5): 61 kB | 26/171 kB | 2.3/8.2 kB | 0.9/118 kB | 0.9/26 kB
+Progress (5): 61 kB | 26/171 kB | 2.3/8.2 kB | 2.3/118 kB | 0.9/26 kB
+Progress (5): 61 kB | 26/171 kB | 2.3/8.2 kB | 2.3/118 kB | 2.3/26 kB
+Progress (5): 61 kB | 26/171 kB | 2.3/8.2 kB | 3.6/118 kB | 2.3/26 kB
+Progress (5): 61 kB | 27/171 kB | 2.3/8.2 kB | 3.6/118 kB | 2.3/26 kB
+Progress (5): 61 kB | 27/171 kB | 2.3/8.2 kB | 3.6/118 kB | 3.6/26 kB
+Progress (5): 61 kB | 27/171 kB | 3.6/8.2 kB | 3.6/118 kB | 3.6/26 kB
+Progress (5): 61 kB | 29/171 kB | 3.6/8.2 kB | 3.6/118 kB | 3.6/26 kB
+Progress (5): 61 kB | 29/171 kB | 3.6/8.2 kB | 5.0/118 kB | 3.6/26 kB
+Progress (5): 61 kB | 29/171 kB | 5.0/8.2 kB | 5.0/118 kB | 3.6/26 kB
+Progress (5): 61 kB | 29/171 kB | 5.0/8.2 kB | 5.0/118 kB | 5.0/26 kB
+Progress (5): 61 kB | 30/171 kB | 5.0/8.2 kB | 5.0/118 kB | 5.0/26 kB
+Progress (5): 61 kB | 30/171 kB | 5.0/8.2 kB | 6.4/118 kB | 5.0/26 kB
+Progress (5): 61 kB | 30/171 kB | 6.4/8.2 kB | 6.4/118 kB | 5.0/26 kB
+Progress (5): 61 kB | 31/171 kB | 6.4/8.2 kB | 6.4/118 kB | 5.0/26 kB
+Progress (5): 61 kB | 31/171 kB | 6.4/8.2 kB | 6.4/118 kB | 6.4/26 kB
+Progress (5): 61 kB | 31/171 kB | 6.4/8.2 kB | 7.7/118 kB | 6.4/26 kB
+Progress (5): 61 kB | 31/171 kB | 7.7/8.2 kB | 7.7/118 kB | 6.4/26 kB
+Progress (5): 61 kB | 31/171 kB | 7.7/8.2 kB | 8.2/118 kB | 6.4/26 kB
+Progress (5): 61 kB | 33/171 kB | 7.7/8.2 kB | 8.2/118 kB | 6.4/26 kB
+Progress (5): 61 kB | 33/171 kB | 7.7/8.2 kB | 9.6/118 kB | 6.4/26 kB
+Progress (5): 61 kB | 33/171 kB | 7.7/8.2 kB | 11/118 kB | 6.4/26 kB 
+Progress (5): 61 kB | 34/171 kB | 7.7/8.2 kB | 11/118 kB | 6.4/26 kB
+Progress (5): 61 kB | 34/171 kB | 8.2 kB | 11/118 kB | 6.4/26 kB    
+Progress (5): 61 kB | 34/171 kB | 8.2 kB | 11/118 kB | 7.7/26 kB
+Progress (5): 61 kB | 34/171 kB | 8.2 kB | 12/118 kB | 7.7/26 kB
+Progress (5): 61 kB | 34/171 kB | 8.2 kB | 12/118 kB | 8.2/26 kB
+Progress (5): 61 kB | 34/171 kB | 8.2 kB | 14/118 kB | 8.2/26 kB
+Progress (5): 61 kB | 36/171 kB | 8.2 kB | 14/118 kB | 8.2/26 kB
+Progress (5): 61 kB | 36/171 kB | 8.2 kB | 15/118 kB | 8.2/26 kB
+Progress (5): 61 kB | 36/171 kB | 8.2 kB | 15/118 kB | 9.6/26 kB
+Progress (5): 61 kB | 37/171 kB | 8.2 kB | 15/118 kB | 9.6/26 kB
+Progress (5): 61 kB | 37/171 kB | 8.2 kB | 16/118 kB | 9.6/26 kB
+Progress (5): 61 kB | 37/171 kB | 8.2 kB | 16/118 kB | 11/26 kB 
+Progress (5): 61 kB | 38/171 kB | 8.2 kB | 16/118 kB | 11/26 kB
+Progress (5): 61 kB | 38/171 kB | 8.2 kB | 18/118 kB | 11/26 kB
+Progress (5): 61 kB | 38/171 kB | 8.2 kB | 18/118 kB | 12/26 kB
+Progress (5): 61 kB | 40/171 kB | 8.2 kB | 18/118 kB | 12/26 kB
+Progress (5): 61 kB | 40/171 kB | 8.2 kB | 19/118 kB | 12/26 kB
+Progress (5): 61 kB | 40/171 kB | 8.2 kB | 19/118 kB | 14/26 kB
+Progress (5): 61 kB | 41/171 kB | 8.2 kB | 19/118 kB | 14/26 kB
+Progress (5): 61 kB | 42/171 kB | 8.2 kB | 19/118 kB | 14/26 kB
+Progress (5): 61 kB | 42/171 kB | 8.2 kB | 19/118 kB | 15/26 kB
+Progress (5): 61 kB | 42/171 kB | 8.2 kB | 20/118 kB | 15/26 kB
+Progress (5): 61 kB | 44/171 kB | 8.2 kB | 20/118 kB | 15/26 kB
+Progress (5): 61 kB | 44/171 kB | 8.2 kB | 20/118 kB | 16/26 kB
+Progress (5): 61 kB | 44/171 kB | 8.2 kB | 22/118 kB | 16/26 kB
+Progress (5): 61 kB | 45/171 kB | 8.2 kB | 22/118 kB | 16/26 kB
+Progress (5): 61 kB | 45/171 kB | 8.2 kB | 22/118 kB | 18/26 kB
+Progress (5): 61 kB | 45/171 kB | 8.2 kB | 23/118 kB | 18/26 kB
+Progress (5): 61 kB | 46/171 kB | 8.2 kB | 23/118 kB | 18/26 kB
+Progress (5): 61 kB | 46/171 kB | 8.2 kB | 25/118 kB | 18/26 kB
+Progress (5): 61 kB | 47/171 kB | 8.2 kB | 25/118 kB | 18/26 kB
+Progress (5): 61 kB | 47/171 kB | 8.2 kB | 25/118 kB | 19/26 kB
+Progress (5): 61 kB | 47/171 kB | 8.2 kB | 26/118 kB | 19/26 kB
+Progress (5): 61 kB | 49/171 kB | 8.2 kB | 26/118 kB | 19/26 kB
+Progress (5): 61 kB | 49/171 kB | 8.2 kB | 26/118 kB | 21/26 kB
+Progress (5): 61 kB | 49/171 kB | 8.2 kB | 27/118 kB | 21/26 kB
+Progress (5): 61 kB | 50/171 kB | 8.2 kB | 27/118 kB | 21/26 kB
+Progress (5): 61 kB | 50/171 kB | 8.2 kB | 27/118 kB | 22/26 kB
+Progress (5): 61 kB | 50/171 kB | 8.2 kB | 29/118 kB | 22/26 kB
+Progress (5): 61 kB | 52/171 kB | 8.2 kB | 29/118 kB | 22/26 kB
+Progress (5): 61 kB | 52/171 kB | 8.2 kB | 30/118 kB | 22/26 kB
+Progress (5): 61 kB | 52/171 kB | 8.2 kB | 30/118 kB | 23/26 kB
+Progress (5): 61 kB | 53/171 kB | 8.2 kB | 30/118 kB | 23/26 kB
+Progress (5): 61 kB | 53/171 kB | 8.2 kB | 31/118 kB | 23/26 kB
+Progress (5): 61 kB | 54/171 kB | 8.2 kB | 31/118 kB | 23/26 kB
+Progress (5): 61 kB | 54/171 kB | 8.2 kB | 33/118 kB | 23/26 kB
+Progress (5): 61 kB | 54/171 kB | 8.2 kB | 33/118 kB | 25/26 kB
+Progress (5): 61 kB | 54/171 kB | 8.2 kB | 34/118 kB | 25/26 kB
+Progress (5): 61 kB | 54/171 kB | 8.2 kB | 36/118 kB | 25/26 kB
+Progress (5): 61 kB | 54/171 kB | 8.2 kB | 36/118 kB | 26 kB   
+Progress (5): 61 kB | 54/171 kB | 8.2 kB | 37/118 kB | 26 kB
+Progress (5): 61 kB | 59/171 kB | 8.2 kB | 37/118 kB | 26 kB
+Progress (5): 61 kB | 59/171 kB | 8.2 kB | 38/118 kB | 26 kB
+Progress (5): 61 kB | 59/171 kB | 8.2 kB | 40/118 kB | 26 kB
+Progress (5): 61 kB | 63/171 kB | 8.2 kB | 40/118 kB | 26 kB
+Progress (5): 61 kB | 63/171 kB | 8.2 kB | 41/118 kB | 26 kB
+Progress (5): 61 kB | 63/171 kB | 8.2 kB | 42/118 kB | 26 kB
+Progress (5): 61 kB | 63/171 kB | 8.2 kB | 44/118 kB | 26 kB
+Progress (5): 61 kB | 63/171 kB | 8.2 kB | 45/118 kB | 26 kB
+Progress (5): 61 kB | 63/171 kB | 8.2 kB | 46/118 kB | 26 kB
+Progress (5): 61 kB | 63/171 kB | 8.2 kB | 48/118 kB | 26 kB
+Progress (5): 61 kB | 63/171 kB | 8.2 kB | 49/118 kB | 26 kB
+Progress (5): 61 kB | 63/171 kB | 8.2 kB | 51/118 kB | 26 kB
+Progress (5): 61 kB | 63/171 kB | 8.2 kB | 52/118 kB | 26 kB
+Progress (5): 61 kB | 63/171 kB | 8.2 kB | 53/118 kB | 26 kB
+Progress (5): 61 kB | 63/171 kB | 8.2 kB | 55/118 kB | 26 kB
+Progress (5): 61 kB | 63/171 kB | 8.2 kB | 59/118 kB | 26 kB
+Progress (5): 61 kB | 63/171 kB | 8.2 kB | 63/118 kB | 26 kB
+                                                            
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.1.1/maven-common-artifact-filters-3.1.1.jar (61 kB at 621 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.12.0/commons-io-2.12.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.1.2/surefire-extensions-spi-3.1.2.jar (8.2 kB at 83 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.1.2/surefire-shared-utils-3.1.2.jar
+Progress (3): 67/171 kB | 63/118 kB | 26 kB
+Progress (3): 71/171 kB | 63/118 kB | 26 kB
+                                           
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.1.2/surefire-extensions-api-3.1.2.jar (26 kB at 261 kB/s)
+Progress (2): 75/171 kB | 63/118 kB
+Progress (2): 80/171 kB | 63/118 kB
+Progress (2): 84/171 kB | 63/118 kB
+Progress (2): 88/171 kB | 63/118 kB
+Progress (2): 90/171 kB | 63/118 kB
+Progress (2): 94/171 kB | 63/118 kB
+Progress (2): 99/171 kB | 63/118 kB
+Progress (2): 103/171 kB | 63/118 kB
+Progress (2): 107/171 kB | 63/118 kB
+Progress (2): 111/171 kB | 63/118 kB
+Progress (2): 115/171 kB | 63/118 kB
+Progress (2): 120/171 kB | 63/118 kB
+Progress (2): 120/171 kB | 67/118 kB
+Progress (2): 123/171 kB | 67/118 kB
+Progress (2): 123/171 kB | 72/118 kB
+Progress (2): 123/171 kB | 74/118 kB
+Progress (2): 123/171 kB | 78/118 kB
+Progress (2): 123/171 kB | 82/118 kB
+Progress (2): 123/171 kB | 86/118 kB
+Progress (2): 123/171 kB | 91/118 kB
+Progress (2): 123/171 kB | 95/118 kB
+Progress (2): 123/171 kB | 99/118 kB
+Progress (2): 123/171 kB | 103/118 kB
+Progress (2): 123/171 kB | 108/118 kB
+Progress (2): 123/171 kB | 112/118 kB
+Progress (2): 123/171 kB | 116/118 kB
+Progress (2): 123/171 kB | 118 kB    
+Progress (2): 127/171 kB | 118 kB
+Progress (2): 131/171 kB | 118 kB
+Progress (2): 136/171 kB | 118 kB
+Progress (2): 140/171 kB | 118 kB
+                                 
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.1.2/surefire-booter-3.1.2.jar (118 kB at 1.0 MB/s)
+Progress (1): 144/171 kB
+Progress (1): 148/171 kB
+Progress (1): 152/171 kB
+Progress (1): 157/171 kB
+Progress (1): 161/171 kB
+Progress (1): 165/171 kB
+Progress (1): 169/171 kB
+Progress (1): 171 kB    
+Progress (2): 171 kB | 0.9/474 kB
+Progress (2): 171 kB | 2.3/474 kB
+                                 
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.1.2/surefire-api-3.1.2.jar (171 kB at 1.3 MB/s)
+Progress (1): 3.6/474 kB
+Progress (1): 5.0/474 kB
+Progress (1): 6.4/474 kB
+Progress (1): 7.7/474 kB
+Progress (1): 8.2/474 kB
+Progress (1): 9.6/474 kB
+Progress (1): 11/474 kB 
+Progress (1): 12/474 kB
+Progress (1): 14/474 kB
+Progress (1): 15/474 kB
+Progress (2): 15/474 kB | 0/2.3 MB
+Progress (2): 16/474 kB | 0/2.3 MB
+Progress (2): 16/474 kB | 0/2.3 MB
+Progress (2): 18/474 kB | 0/2.3 MB
+Progress (2): 18/474 kB | 0/2.3 MB
+Progress (2): 19/474 kB | 0/2.3 MB
+Progress (2): 21/474 kB | 0/2.3 MB
+Progress (2): 22/474 kB | 0/2.3 MB
+Progress (2): 22/474 kB | 0/2.3 MB
+Progress (2): 22/474 kB | 0/2.3 MB
+Progress (2): 23/474 kB | 0/2.3 MB
+Progress (2): 25/474 kB | 0/2.3 MB
+Progress (2): 25/474 kB | 0/2.3 MB
+Progress (2): 26/474 kB | 0/2.3 MB
+Progress (2): 26/474 kB | 0/2.3 MB
+Progress (2): 27/474 kB | 0/2.3 MB
+Progress (2): 27/474 kB | 0/2.3 MB
+Progress (2): 32/474 kB | 0/2.3 MB
+Progress (2): 32/474 kB | 0/2.3 MB
+Progress (2): 32/474 kB | 0/2.3 MB
+Progress (2): 32/474 kB | 0/2.3 MB
+Progress (2): 36/474 kB | 0/2.3 MB
+Progress (2): 36/474 kB | 0/2.3 MB
+Progress (2): 36/474 kB | 0/2.3 MB
+Progress (2): 40/474 kB | 0/2.3 MB
+Progress (2): 40/474 kB | 0/2.3 MB
+Progress (2): 40/474 kB | 0/2.3 MB
+Progress (2): 44/474 kB | 0/2.3 MB
+Progress (2): 44/474 kB | 0/2.3 MB
+Progress (2): 48/474 kB | 0/2.3 MB
+Progress (2): 48/474 kB | 0/2.3 MB
+Progress (2): 49/474 kB | 0/2.3 MB
+Progress (2): 49/474 kB | 0/2.3 MB
+Progress (2): 49/474 kB | 0/2.3 MB
+Progress (2): 53/474 kB | 0/2.3 MB
+Progress (2): 53/474 kB | 0/2.3 MB
+Progress (2): 53/474 kB | 0/2.3 MB
+Progress (2): 58/474 kB | 0/2.3 MB
+Progress (2): 58/474 kB | 0/2.3 MB
+Progress (2): 58/474 kB | 0/2.3 MB
+Progress (2): 58/474 kB | 0/2.3 MB
+Progress (2): 62/474 kB | 0/2.3 MB
+Progress (2): 62/474 kB | 0/2.3 MB
+Progress (2): 62/474 kB | 0/2.3 MB
+Progress (2): 62/474 kB | 0/2.3 MB
+Progress (2): 66/474 kB | 0/2.3 MB
+Progress (2): 66/474 kB | 0/2.3 MB
+Progress (2): 66/474 kB | 0/2.3 MB
+Progress (2): 66/474 kB | 0/2.3 MB
+Progress (2): 66/474 kB | 0/2.3 MB
+Progress (2): 66/474 kB | 0/2.3 MB
+Progress (2): 66/474 kB | 0/2.3 MB
+Progress (2): 66/474 kB | 0/2.3 MB
+Progress (2): 66/474 kB | 0/2.3 MB
+Progress (2): 66/474 kB | 0.1/2.3 MB
+Progress (2): 66/474 kB | 0.1/2.3 MB
+Progress (2): 66/474 kB | 0.1/2.3 MB
+Progress (2): 66/474 kB | 0.1/2.3 MB
+Progress (2): 66/474 kB | 0.1/2.3 MB
+Progress (2): 66/474 kB | 0.1/2.3 MB
+Progress (2): 66/474 kB | 0.1/2.3 MB
+Progress (2): 66/474 kB | 0.1/2.3 MB
+Progress (2): 70/474 kB | 0.1/2.3 MB
+Progress (2): 75/474 kB | 0.1/2.3 MB
+Progress (2): 79/474 kB | 0.1/2.3 MB
+Progress (2): 82/474 kB | 0.1/2.3 MB
+Progress (2): 86/474 kB | 0.1/2.3 MB
+Progress (2): 86/474 kB | 0.1/2.3 MB
+Progress (2): 86/474 kB | 0.1/2.3 MB
+Progress (2): 86/474 kB | 0.1/2.3 MB
+Progress (2): 90/474 kB | 0.1/2.3 MB
+Progress (2): 90/474 kB | 0.1/2.3 MB
+Progress (2): 90/474 kB | 0.1/2.3 MB
+Progress (2): 95/474 kB | 0.1/2.3 MB
+Progress (2): 99/474 kB | 0.1/2.3 MB
+Progress (2): 103/474 kB | 0.1/2.3 MB
+Progress (2): 103/474 kB | 0.1/2.3 MB
+Progress (2): 107/474 kB | 0.1/2.3 MB
+Progress (2): 107/474 kB | 0.1/2.3 MB
+Progress (2): 107/474 kB | 0.1/2.3 MB
+Progress (2): 107/474 kB | 0.1/2.3 MB
+Progress (2): 112/474 kB | 0.1/2.3 MB
+Progress (2): 115/474 kB | 0.1/2.3 MB
+Progress (2): 119/474 kB | 0.1/2.3 MB
+Progress (2): 123/474 kB | 0.1/2.3 MB
+Progress (2): 123/474 kB | 0.1/2.3 MB
+Progress (2): 123/474 kB | 0.1/2.3 MB
+Progress (2): 123/474 kB | 0.1/2.3 MB
+Progress (2): 123/474 kB | 0.1/2.3 MB
+Progress (2): 127/474 kB | 0.1/2.3 MB
+Progress (2): 127/474 kB | 0.1/2.3 MB
+Progress (2): 132/474 kB | 0.1/2.3 MB
+Progress (2): 136/474 kB | 0.1/2.3 MB
+Progress (2): 139/474 kB | 0.1/2.3 MB
+Progress (2): 139/474 kB | 0.1/2.3 MB
+Progress (2): 143/474 kB | 0.1/2.3 MB
+Progress (2): 143/474 kB | 0.2/2.3 MB
+Progress (2): 143/474 kB | 0.2/2.3 MB
+Progress (2): 148/474 kB | 0.2/2.3 MB
+Progress (2): 148/474 kB | 0.2/2.3 MB
+Progress (2): 152/474 kB | 0.2/2.3 MB
+Progress (2): 156/474 kB | 0.2/2.3 MB
+Progress (2): 156/474 kB | 0.2/2.3 MB
+Progress (2): 160/474 kB | 0.2/2.3 MB
+Progress (2): 160/474 kB | 0.2/2.3 MB
+Progress (2): 160/474 kB | 0.2/2.3 MB
+Progress (2): 164/474 kB | 0.2/2.3 MB
+Progress (2): 164/474 kB | 0.2/2.3 MB
+Progress (2): 168/474 kB | 0.2/2.3 MB
+Progress (2): 172/474 kB | 0.2/2.3 MB
+Progress (2): 177/474 kB | 0.2/2.3 MB
+Progress (2): 177/474 kB | 0.2/2.3 MB
+Progress (2): 177/474 kB | 0.2/2.3 MB
+Progress (2): 181/474 kB | 0.2/2.3 MB
+Progress (2): 181/474 kB | 0.2/2.3 MB
+Progress (2): 185/474 kB | 0.2/2.3 MB
+Progress (2): 185/474 kB | 0.2/2.3 MB
+Progress (2): 189/474 kB | 0.2/2.3 MB
+Progress (2): 189/474 kB | 0.2/2.3 MB
+Progress (2): 197/474 kB | 0.2/2.3 MB
+Progress (2): 197/474 kB | 0.2/2.3 MB
+Progress (2): 197/474 kB | 0.2/2.3 MB
+Progress (2): 197/474 kB | 0.2/2.3 MB
+Progress (2): 213/474 kB | 0.2/2.3 MB
+Progress (2): 213/474 kB | 0.2/2.3 MB
+Progress (2): 229/474 kB | 0.2/2.3 MB
+Progress (2): 229/474 kB | 0.2/2.3 MB
+Progress (2): 246/474 kB | 0.2/2.3 MB
+Progress (2): 246/474 kB | 0.2/2.3 MB
+Progress (2): 262/474 kB | 0.2/2.3 MB
+Progress (2): 262/474 kB | 0.3/2.3 MB
+Progress (2): 262/474 kB | 0.3/2.3 MB
+Progress (2): 279/474 kB | 0.3/2.3 MB
+Progress (2): 295/474 kB | 0.3/2.3 MB
+Progress (2): 295/474 kB | 0.3/2.3 MB
+Progress (2): 311/474 kB | 0.3/2.3 MB
+Progress (2): 311/474 kB | 0.3/2.3 MB
+Progress (2): 311/474 kB | 0.3/2.3 MB
+Progress (2): 328/474 kB | 0.3/2.3 MB
+Progress (2): 344/474 kB | 0.3/2.3 MB
+Progress (2): 344/474 kB | 0.3/2.3 MB
+Progress (2): 344/474 kB | 0.4/2.3 MB
+Progress (2): 360/474 kB | 0.4/2.3 MB
+Progress (2): 377/474 kB | 0.4/2.3 MB
+Progress (2): 377/474 kB | 0.4/2.3 MB
+Progress (2): 377/474 kB | 0.4/2.3 MB
+Progress (2): 393/474 kB | 0.4/2.3 MB
+Progress (2): 393/474 kB | 0.4/2.3 MB
+Progress (2): 410/474 kB | 0.4/2.3 MB
+Progress (2): 426/474 kB | 0.4/2.3 MB
+Progress (2): 442/474 kB | 0.4/2.3 MB
+Progress (2): 442/474 kB | 0.4/2.3 MB
+Progress (2): 442/474 kB | 0.4/2.3 MB
+Progress (2): 459/474 kB | 0.4/2.3 MB
+Progress (2): 474 kB | 0.4/2.3 MB    
+Progress (2): 474 kB | 0.5/2.3 MB
+Progress (2): 474 kB | 0.5/2.3 MB
+Progress (2): 474 kB | 0.5/2.3 MB
+Progress (2): 474 kB | 0.5/2.3 MB
+Progress (2): 474 kB | 0.5/2.3 MB
+Progress (2): 474 kB | 0.5/2.3 MB
+Progress (2): 474 kB | 0.5/2.3 MB
+Progress (2): 474 kB | 0.6/2.3 MB
+Progress (2): 474 kB | 0.6/2.3 MB
+Progress (2): 474 kB | 0.6/2.3 MB
+Progress (2): 474 kB | 0.6/2.3 MB
+Progress (2): 474 kB | 0.6/2.3 MB
+Progress (2): 474 kB | 0.6/2.3 MB
+Progress (2): 474 kB | 0.7/2.3 MB
+                                 
+Downloaded from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.12.0/commons-io-2.12.0.jar (474 kB at 2.3 MB/s)
+Progress (1): 0.7/2.3 MB
+Progress (1): 0.7/2.3 MB
+Progress (1): 0.7/2.3 MB
+Progress (1): 0.7/2.3 MB
+Progress (1): 0.7/2.3 MB
+Progress (1): 0.8/2.3 MB
+Progress (1): 0.8/2.3 MB
+Progress (1): 0.8/2.3 MB
+Progress (1): 0.8/2.3 MB
+Progress (1): 0.8/2.3 MB
+Progress (1): 0.8/2.3 MB
+Progress (1): 0.9/2.3 MB
+Progress (1): 0.9/2.3 MB
+Progress (1): 0.9/2.3 MB
+Progress (1): 0.9/2.3 MB
+Progress (1): 0.9/2.3 MB
+Progress (1): 0.9/2.3 MB
+Progress (1): 1.0/2.3 MB
+Progress (1): 1.0/2.3 MB
+Progress (1): 1.0/2.3 MB
+Progress (1): 1.0/2.3 MB
+Progress (1): 1.0/2.3 MB
+Progress (1): 1.0/2.3 MB
+Progress (1): 1.1/2.3 MB
+Progress (1): 1.1/2.3 MB
+Progress (1): 1.1/2.3 MB
+Progress (1): 1.1/2.3 MB
+Progress (1): 1.1/2.3 MB
+Progress (1): 1.1/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3 MB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.1.2/surefire-shared-utils-3.1.2.jar (2.3 MB at 7.4 MB/s)
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.1.2/surefire-junit-platform-3.1.2.pom
+Progress (1): 847 B
+Progress (1): 3.5 kB
+Progress (1): 4.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.1.2/surefire-junit-platform-3.1.2.pom (4.7 kB at 86 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.1.2/surefire-providers-3.1.2.pom
+Progress (1): 849 B
+Progress (1): 2.6 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.1.2/surefire-providers-3.1.2.pom (2.6 kB at 67 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.1.2/common-java5-3.1.2.pom
+Progress (1): 849 B
+Progress (1): 2.6 kB
+Progress (1): 2.8 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.1.2/common-java5-3.1.2.pom (2.8 kB at 74 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.9.2/junit-platform-launcher-1.9.2.pom
+Progress (1): 966 B
+Progress (1): 3.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.9.2/junit-platform-launcher-1.9.2.pom (3.0 kB at 84 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.1.2/surefire-junit-platform-3.1.2.jar
+Progress (1): 7.4/27 kB
+Progress (1): 16/27 kB 
+Progress (1): 25/27 kB
+Progress (1): 27 kB   
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.1.2/surefire-junit-platform-3.1.2.jar (27 kB at 646 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.1.2/common-java5-3.1.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.9.2/junit-platform-launcher-1.9.2.jar
+Progress (1): 7.7/169 kB
+Progress (1): 16/169 kB 
+Progress (1): 25/169 kB
+Progress (2): 25/169 kB | 7.7/18 kB
+Progress (2): 25/169 kB | 8.2/18 kB
+Progress (2): 33/169 kB | 8.2/18 kB
+Progress (2): 33/169 kB | 18 kB    
+Progress (2): 49/169 kB | 18 kB
+Progress (2): 66/169 kB | 18 kB
+Progress (2): 82/169 kB | 18 kB
+Progress (2): 98/169 kB | 18 kB
+Progress (2): 115/169 kB | 18 kB
+Progress (2): 131/169 kB | 18 kB
+Progress (2): 147/169 kB | 18 kB
+                                
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.1.2/common-java5-3.1.2.jar (18 kB at 474 kB/s)
+Progress (1): 164/169 kB
+Progress (1): 169 kB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.9.2/junit-platform-launcher-1.9.2.jar (169 kB at 3.8 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.10.2/junit-platform-launcher-1.10.2.pom
+Progress (1): 967 B
+Progress (1): 3.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.10.2/junit-platform-launcher-1.10.2.pom (3.0 kB at 95 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.10.2/junit-platform-launcher-1.10.2.jar
+Progress (1): 3.2/184 kB
+Progress (1): 11/184 kB 
+Progress (1): 28/184 kB
+Progress (1): 44/184 kB
+Progress (1): 61/184 kB
+Progress (1): 77/184 kB
+Progress (1): 93/184 kB
+Progress (1): 110/184 kB
+Progress (1): 126/184 kB
+Progress (1): 142/184 kB
+Progress (1): 159/184 kB
+Progress (1): 175/184 kB
+Progress (1): 184 kB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.10.2/junit-platform-launcher-1.10.2.jar (184 kB at 3.2 MB/s)
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running pt.psoft.g1.psoftg1.authormanagement.model.AuthorTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.230 s -- in pt.psoft.g1.psoftg1.authormanagement.model.AuthorTest
+[INFO] Running pt.psoft.g1.psoftg1.authormanagement.model.BioTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in pt.psoft.g1.psoftg1.authormanagement.model.BioTest
+[INFO] Running pt.psoft.g1.psoftg1.authormanagement.repository.AuthorRepositoryIntegrationTest
+20:51:18.500 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [pt.psoft.g1.psoftg1.authormanagement.repository.AuthorRepositoryIntegrationTest]: AuthorRepositoryIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+20:51:18.714 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration pt.psoft.g1.psoftg1.PsoftG1Application for test class pt.psoft.g1.psoftg1.authormanagement.repository.AuthorRepositoryIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-04T20:51:19.289Z  INFO 4752 --- [           main] .g.p.a.r.AuthorRepositoryIntegrationTest : Starting AuthorRepositoryIntegrationTest using Java 17.0.21.1 with PID 4752 (started by monrely in D:\University\ODSOFT\project\base-project)
+2026-12-04T20:51:19.293Z  INFO 4752 --- [           main] .g.p.a.r.AuthorRepositoryIntegrationTest : No active profile set, falling back to 1 default profile: "default"
+2026-12-04T20:51:20.205Z  INFO 4752 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-04T20:51:20.510Z  INFO 4752 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 289 ms. Found 9 JPA repository interfaces.
+2026-12-04T20:51:20.599Z  INFO 4752 --- [           main] beddedDataSourceBeanFactoryPostProcessor : Replacing 'dataSource' DataSource bean with embedded version
+2026-12-04T20:51:20.917Z  INFO 4752 --- [           main] o.s.j.d.e.EmbeddedDatabaseFactory        : Starting embedded database: url='jdbc:h2:mem:39f844a4-0d4d-45da-9ac0-f240a350c36b;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-12-04T20:51:21.268Z  INFO 4752 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-04T20:51:21.354Z  INFO 4752 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-12-04T20:51:21.407Z  INFO 4752 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-04T20:51:21.742Z  INFO 4752 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-04T20:51:21.818Z  WARN 4752 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-04T20:51:23.406Z  INFO 4752 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: create table author (author_number bigint not null, bio varchar(4096) not null, name varchar(150), version bigint not null, photo_id bigint, primary key (author_number))
+Hibernate: create table book (pk bigint not null, description varchar(4096), isbn varchar(16), title varchar(128), version bigint, photo_id bigint, genre_pk bigint not null, primary key (pk))
+Hibernate: create table book_authors (book_pk bigint not null, authors_author_number bigint not null)
+Hibernate: create table fine (pk bigint not null, cents_value integer not null, fine_value_per_day_in_cents integer, lending_pk bigint not null, primary key (pk))
+Hibernate: create table forbidden_name (pk bigint not null, forbidden_name varchar(255) not null, primary key (pk))
+Hibernate: create table genre (pk bigint not null, genre varchar(100) not null, primary key (pk))
+Hibernate: create table lending (pk bigint not null, commentary varchar(1024), fine_value_per_day_in_cents integer not null, lending_number varchar(32), limit_date date not null, returned_date date, start_date date not null, version bigint not null, book_pk bigint not null, reader_details_pk bigint not null, primary key (pk))
+Hibernate: create table photo (pk bigint not null, photo_file varchar(255) not null, primary key (pk))
+Hibernate: create table reader_details (pk bigint not null, birth_date date not null, gdpr_consent boolean, marketing_consent boolean, phone_number varchar(255), reader_number varchar(255), third_party_sharing_consent boolean, version bigint, photo_id bigint, reader_user_id bigint, primary key (pk))
+Hibernate: create table reader_details_interest_list (reader_details_pk bigint not null, interest_list_pk bigint not null)
+Hibernate: create table t_user (dtype varchar(31) not null, user_id bigint not null, created_at timestamp(6) not null, created_by varchar(255) not null, enabled boolean not null, modified_at timestamp(6) not null, modified_by varchar(255) not null, name varchar(150), password varchar(255) not null, username varchar(255) not null, version bigint, primary key (user_id))
+Hibernate: create table user_authorities (user_user_id bigint not null, authorities varbinary(255))
+Hibernate: alter table if exists author drop constraint if exists UK_8ohfehogmsk0lvd215had37h1
+Hibernate: alter table if exists author add constraint UK_8ohfehogmsk0lvd215had37h1 unique (photo_id)
+Hibernate: alter table if exists book drop constraint if exists uc_book_isbn
+Hibernate: alter table if exists book add constraint uc_book_isbn unique (isbn)
+Hibernate: alter table if exists book drop constraint if exists UK_iht4edf5qjsosvs5wh329vsis
+Hibernate: alter table if exists book add constraint UK_iht4edf5qjsosvs5wh329vsis unique (photo_id)
+Hibernate: alter table if exists fine drop constraint if exists UK_i5vn483xq5sb1ulcusavk5hnc
+Hibernate: alter table if exists fine add constraint UK_i5vn483xq5sb1ulcusavk5hnc unique (lending_pk)
+Hibernate: alter table if exists genre drop constraint if exists UK_89b48lwadspmkos0rx7hidlty
+Hibernate: alter table if exists genre add constraint UK_89b48lwadspmkos0rx7hidlty unique (genre)
+Hibernate: alter table if exists lending drop constraint if exists UKb1kindqejxfb0yx241lm29e2n
+Hibernate: alter table if exists lending add constraint UKb1kindqejxfb0yx241lm29e2n unique (lending_number)
+Hibernate: alter table if exists reader_details drop constraint if exists UK_7cbncm4p1o5bxhttg848dl5dc
+Hibernate: alter table if exists reader_details add constraint UK_7cbncm4p1o5bxhttg848dl5dc unique (photo_id)
+Hibernate: alter table if exists reader_details drop constraint if exists UK_b2x6thvymexlbt9itvundg84p
+Hibernate: alter table if exists reader_details add constraint UK_b2x6thvymexlbt9itvundg84p unique (reader_user_id)
+Hibernate: alter table if exists t_user drop constraint if exists UK_jhib4legehrm4yscx9t3lirqi
+Hibernate: alter table if exists t_user add constraint UK_jhib4legehrm4yscx9t3lirqi unique (username)
+Hibernate: create sequence author_seq start with 1 increment by 50
+Hibernate: create sequence book_seq start with 1 increment by 50
+Hibernate: create sequence fine_seq start with 1 increment by 50
+Hibernate: create sequence forbidden_name_seq start with 1 increment by 50
+Hibernate: create sequence genre_seq start with 1 increment by 50
+Hibernate: create sequence lending_seq start with 1 increment by 50
+Hibernate: create sequence photo_seq start with 1 increment by 50
+Hibernate: create sequence reader_details_seq start with 1 increment by 50
+Hibernate: create sequence t_user_seq start with 1 increment by 50
+Hibernate: alter table if exists author add constraint FKlcc5qir879nsu8vjhfflfl3vm foreign key (photo_id) references photo
+Hibernate: alter table if exists book add constraint FKc4kkvusmioiqpnhuhic8wsjsv foreign key (photo_id) references photo
+Hibernate: alter table if exists book add constraint FKb2b9ofh06sbwdxvvhepcec7 foreign key (genre_pk) references genre
+Hibernate: alter table if exists book_authors add constraint FKkhnivov03734cv65f093rbnqk foreign key (authors_author_number) references author
+Hibernate: alter table if exists book_authors add constraint FKey9jk2is5wfykignfdwiqcnh3 foreign key (book_pk) references book
+Hibernate: alter table if exists fine add constraint FK86ehbbpfbm1rowx2ef2npe6iu foreign key (lending_pk) references lending
+Hibernate: alter table if exists lending add constraint FKpg16261b2ws5fy4qblkhog13a foreign key (book_pk) references book
+Hibernate: alter table if exists lending add constraint FKt045xcbmbhiyrxpucs8csbrrm foreign key (reader_details_pk) references reader_details
+Hibernate: alter table if exists reader_details add constraint FKarvajm1nx7uca9462u5cswosy foreign key (photo_id) references photo
+Hibernate: alter table if exists reader_details add constraint FKcwr89cy78vobvmxriafrr0elc foreign key (reader_user_id) references t_user
+Hibernate: alter table if exists reader_details_interest_list add constraint FKs5hbn8qk95hlivueobu34p78r foreign key (interest_list_pk) references genre
+Hibernate: alter table if exists reader_details_interest_list add constraint FK4s9ktg7b14jstci1r8sspj99 foreign key (reader_details_pk) references reader_details
+Hibernate: alter table if exists user_authorities add constraint FKg3ms6twsd5wemq30u2bvhj7if foreign key (user_user_id) references t_user
+2026-12-04T20:51:23.497Z  INFO 4752 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T20:51:23.973Z  INFO 4752 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-04T20:51:25.459Z  INFO 4752 --- [           main] .g.p.a.r.AuthorRepositoryIntegrationTest : Started AuthorRepositoryIntegrationTest in 6.65 seconds (process running for 8.363)
+mvnw.cmd : OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classp
+ath has been appended
+At line:1 char:568
++ ... gnostics.Stopwatch]::StartNew(); & .\mvnw.cmd clean test *>&1 | Out-F ...
++                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (OpenJDK 64-Bit ...s been appended:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Hibernate: select next value for author_seq
+Hibernate: insert into author (bio,name,photo_id,version,author_number) values (?,?,?,?,?)
+Hibernate: select a1_0.author_number,a1_0.bio,a1_0.name,a1_0.photo_id,a1_0.version from author a1_0 where a1_0.name=?
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.179 s -- in pt.psoft.g1.psoftg1.authormanagement.repository.AuthorRepositoryIntegrationTest
+[INFO] Running pt.psoft.g1.psoftg1.authormanagement.services.AuthorServiceImplIntegrationTest
+2026-12-04T20:51:26.464Z  INFO 4752 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [pt.psoft.g1.psoftg1.authormanagement.services.AuthorServiceImplIntegrationTest]: AuthorServiceImplIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-04T20:51:26.491Z  INFO 4752 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration pt.psoft.g1.psoftg1.PsoftG1Application for test class pt.psoft.g1.psoftg1.authormanagement.services.AuthorServiceImplIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-04T20:51:26.536Z  INFO 4752 --- [           main] g.p.a.s.AuthorServiceImplIntegrationTest : Starting AuthorServiceImplIntegrationTest using Java 17.0.21.1 with PID 4752 (started by monrely in D:\University\ODSOFT\project\base-project)
+2026-12-04T20:51:26.536Z  INFO 4752 --- [           main] g.p.a.s.AuthorServiceImplIntegrationTest : No active profile set, falling back to 1 default profile: "default"
+2026-12-04T20:51:27.391Z  INFO 4752 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-04T20:51:27.479Z  INFO 4752 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 87 ms. Found 9 JPA repository interfaces.
+2026-12-04T20:51:28.941Z  INFO 4752 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-04T20:51:28.947Z  INFO 4752 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-04T20:51:28.957Z  INFO 4752 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-04T20:51:28.963Z  INFO 4752 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-04T20:51:29.011Z  INFO 4752 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn5: url=jdbc:h2:mem:testdb user=MYSQLUSER
+2026-12-04T20:51:29.017Z  INFO 4752 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-04T20:51:29.033Z  WARN 4752 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-04T20:51:29.535Z  INFO 4752 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-04T20:51:29.577Z  INFO 4752 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T20:51:32.061Z  WARN 4752 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-04T20:51:33.605Z  INFO 4752 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@76da1984, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@62b81449, org.springframework.security.web.context.SecurityContextHolderFilter@326312ac, org.springframework.security.web.header.HeaderWriterFilter@53055326, org.springframework.web.filter.CorsFilter@6d2ea1bc, org.springframework.security.web.authentication.logout.LogoutFilter@4d10360e, org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter@1235aa76, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@4b885032, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@67d62e17, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@48fcc19a, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@5d617472, org.springframework.security.web.session.SessionManagementFilter@3a95bc49, org.springframework.security.web.access.ExceptionTranslationFilter@445911f6, org.springframework.security.web.access.intercept.AuthorizationFilter@1faa627c]
+2026-12-04T20:51:34.686Z  INFO 4752 --- [           main] g.p.a.s.AuthorServiceImplIntegrationTest : Started AuthorServiceImplIntegrationTest in 8.181 seconds (process running for 17.59)
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.348 s -- in pt.psoft.g1.psoftg1.authormanagement.services.AuthorServiceImplIntegrationTest
+[INFO] Running pt.psoft.g1.psoftg1.bookmanagement.model.BookTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in pt.psoft.g1.psoftg1.bookmanagement.model.BookTest
+[INFO] Running pt.psoft.g1.psoftg1.bookmanagement.model.DescriptionTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in pt.psoft.g1.psoftg1.bookmanagement.model.DescriptionTest
+[INFO] Running pt.psoft.g1.psoftg1.bookmanagement.model.IsbnTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in pt.psoft.g1.psoftg1.bookmanagement.model.IsbnTest
+[INFO] Running pt.psoft.g1.psoftg1.bookmanagement.model.TitleTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in pt.psoft.g1.psoftg1.bookmanagement.model.TitleTest
+[INFO] Running pt.psoft.g1.psoftg1.genremanagement.model.GenreTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in pt.psoft.g1.psoftg1.genremanagement.model.GenreTest
+[INFO] Running pt.psoft.g1.psoftg1.lendingmanagement.model.LendingNumberTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in pt.psoft.g1.psoftg1.lendingmanagement.model.LendingNumberTest
+[INFO] Running pt.psoft.g1.psoftg1.lendingmanagement.model.LendingTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.146 s -- in pt.psoft.g1.psoftg1.lendingmanagement.model.LendingTest
+[INFO] Running pt.psoft.g1.psoftg1.lendingmanagement.repositories.LendingRepositoryIntegrationTest
+2026-12-04T20:51:35.046Z  INFO 4752 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [pt.psoft.g1.psoftg1.lendingmanagement.repositories.LendingRepositoryIntegrationTest]: LendingRepositoryIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-04T20:51:35.065Z  INFO 4752 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration pt.psoft.g1.psoftg1.PsoftG1Application for test class pt.psoft.g1.psoftg1.lendingmanagement.repositories.LendingRepositoryIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-04T20:51:35.093Z  INFO 4752 --- [           main] g.p.l.r.LendingRepositoryIntegrationTest : Starting LendingRepositoryIntegrationTest using Java 17.0.21.1 with PID 4752 (started by monrely in D:\University\ODSOFT\project\base-project)
+2026-12-04T20:51:35.093Z  INFO 4752 --- [           main] g.p.l.r.LendingRepositoryIntegrationTest : No active profile set, falling back to 1 default profile: "default"
+2026-12-04T20:51:35.483Z  INFO 4752 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-04T20:51:35.565Z  INFO 4752 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 81 ms. Found 9 JPA repository interfaces.
+2026-12-04T20:51:35.697Z  INFO 4752 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-04T20:51:35.699Z  INFO 4752 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-04T20:51:35.707Z  INFO 4752 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-04T20:51:35.708Z  INFO 4752 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-04T20:51:35.709Z  INFO 4752 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn15: url=jdbc:h2:mem:testdb user=MYSQLUSER
+2026-12-04T20:51:35.709Z  INFO 4752 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-04T20:51:35.710Z  WARN 4752 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-04T20:51:35.976Z  INFO 4752 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-04T20:51:36.027Z  INFO 4752 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T20:51:36.479Z  WARN 4752 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-04T20:51:36.726Z  INFO 4752 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4119a22c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@455d5b33, org.springframework.security.web.context.SecurityContextHolderFilter@e11248f, org.springframework.security.web.header.HeaderWriterFilter@59f3c17e, org.springframework.web.filter.CorsFilter@3b782329, org.springframework.security.web.authentication.logout.LogoutFilter@45d7e92, org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter@53d519cb, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@29ce06b0, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@34616f67, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@735ea0a4, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1c7f3eae, org.springframework.security.web.session.SessionManagementFilter@79c1301b, org.springframework.security.web.access.ExceptionTranslationFilter@60cb502a, org.springframework.security.web.access.intercept.AuthorizationFilter@4608590d]
+2026-12-04T20:51:36.934Z  INFO 4752 --- [           main] g.p.l.r.LendingRepositoryIntegrationTest : Started LendingRepositoryIntegrationTest in 1.866 seconds (process running for 19.838)
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.334 s -- in pt.psoft.g1.psoftg1.lendingmanagement.repositories.LendingRepositoryIntegrationTest
+[INFO] Running pt.psoft.g1.psoftg1.lendingmanagement.services.LendingServiceImplTest
+2026-12-04T20:51:38.382Z  INFO 4752 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [pt.psoft.g1.psoftg1.lendingmanagement.services.LendingServiceImplTest]: LendingServiceImplTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-04T20:51:38.399Z  INFO 4752 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration pt.psoft.g1.psoftg1.PsoftG1Application for test class pt.psoft.g1.psoftg1.lendingmanagement.services.LendingServiceImplTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.427 s -- in pt.psoft.g1.psoftg1.lendingmanagement.services.LendingServiceImplTest
+[INFO] Running pt.psoft.g1.psoftg1.PsoftG1ApplicationTests
+2026-12-04T20:51:38.810Z  INFO 4752 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [pt.psoft.g1.psoftg1.PsoftG1ApplicationTests]: PsoftG1ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-04T20:51:38.817Z  INFO 4752 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration pt.psoft.g1.psoftg1.PsoftG1Application for test class pt.psoft.g1.psoftg1.PsoftG1ApplicationTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in pt.psoft.g1.psoftg1.PsoftG1ApplicationTests
+[INFO] Running pt.psoft.g1.psoftg1.readermanagement.model.BirthDateTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in pt.psoft.g1.psoftg1.readermanagement.model.BirthDateTest
+[INFO] Running pt.psoft.g1.psoftg1.readermanagement.model.PhoneNumberTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in pt.psoft.g1.psoftg1.readermanagement.model.PhoneNumberTest
+[INFO] Running pt.psoft.g1.psoftg1.readermanagement.model.ReaderTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.177 s -- in pt.psoft.g1.psoftg1.readermanagement.model.ReaderTest
+[INFO] Running pt.psoft.g1.psoftg1.shared.model.NameTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in pt.psoft.g1.psoftg1.shared.model.NameTest
+[INFO] Running pt.psoft.g1.psoftg1.shared.model.PhotoTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in pt.psoft.g1.psoftg1.shared.model.PhotoTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 102, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  40.285 s
+[INFO] Finished at: 2026-12-04T20:51:39Z
+[INFO] ------------------------------------------------------------------------

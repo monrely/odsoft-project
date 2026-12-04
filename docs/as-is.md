@@ -30,6 +30,6 @@ Evidence: [evidence/02-mvnw-version.txt](evidence/02-mvnw-version.txt),
 | ID | Finding | Status |
 |---|---|---|
 | F1 | Delivered code had uncommitted work from the previous team. | Resolved by the `base` snapshot. |
-| F2 | Maven Wrapper incomplete → project not reproducible out of the box. | **Confirmed.** |
+| F2 | Maven Wrapper incomplete → project not reproducible out of the box. |
 
 ## TBD
