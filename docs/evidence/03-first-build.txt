@@ -1,0 +1,18 @@
+﻿mvnw.cmd : The system cannot find the file D:\University\ODSOFT\project\base-project\.mvn\wrapper\maven-wrapper.propert
+ies.
+At line:1 char:518
++ ... tion.CultureInfo]::new('en-US'); & .\mvnw.cmd clean test *>&1 | Out-F ...
++                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (The system cann...per.properties.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Exception calling "DownloadFile" with "2" argument(s): "An exception occurred during a WebClient request."
+At line:1 char:282
++ ... pe]::Tls12; $webclient.DownloadFile('https://repo.maven.apache.org/ma ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : WebException
+ 
+The system cannot find the file D:\University\ODSOFT\project\base-project\.mvn\wrapper\maven-wrapper.properties.
+Error: Could not find or load main class org.apache.maven.wrapper.MavenWrapperMain
+Caused by: java.lang.ClassNotFoundException: org.apache.maven.wrapper.MavenWrapperMain
