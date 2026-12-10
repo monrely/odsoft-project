@@ -15,6 +15,17 @@ Measured on Windows 11, Java 17 (Temurin 17.0.21.1), Maven 3.9.9,
 | Build time, warm cache (avg of 4)     | 36.76 s (min 36.13, max 37.02) |
 | Stability                              | all 102 pass in every run |
 
+### Coverage (JaCoCo 0.8.8)
+
+One `./mvnw.cmd clean verify` run on the same machine; all 139 classes
+counted, no exclusions. Evidence: `evidence/10` (build log),
+`evidence/11` (per-class CSV).
+
+| Metric | Value |
+|---|---|
+| Line coverage   | 19.5 % (558 / 2868) |
+| Branch coverage | 4.5 % (117 / 2579) |
+
 ## Improved
 
 *TBD — fill in after each improvement (coverage tooling, CI pipeline, etc.).*

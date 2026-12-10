@@ -1,0 +1,1204 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< pt.psoft.g1:psoft-g1 >------------------------
+[INFO] Building psoft-g1 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.3.0/maven-jar-plugin-3.3.0.pom
+Progress (1): 787 B
+Progress (1): 843 B
+Progress (1): 2.3 kB
+Progress (1): 5.2 kB
+Progress (1): 6.5 kB
+Progress (1): 6.8 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.3.0/maven-jar-plugin-3.3.0.pom (6.8 kB at 15 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/37/maven-plugins-37.pom
+Progress (1): 753 B
+Progress (1): 810 B
+Progress (1): 2.4 kB
+Progress (1): 4.7 kB
+Progress (1): 6.4 kB
+Progress (1): 9.0 kB
+Progress (1): 9.9 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/37/maven-plugins-37.pom (9.9 kB at 121 kB/s)
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ psoft-g1 ---
+[INFO] Deleting D:\University\ODSOFT\project\base-project\target
+[INFO] 
+[INFO] --- jacoco:0.8.8:prepare-agent (default-prepare-agent) @ psoft-g1 ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/file-management/1.2.1/file-management-1.2.1.pom
+Progress (1): 788 B
+Progress (1): 850 B
+Progress (1): 2.7 kB
+Progress (1): 3.9 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/file-management/1.2.1/file-management-1.2.1.pom (3.9 kB at 114 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/10/maven-shared-components-10.pom
+Progress (1): 776 B
+Progress (1): 835 B
+Progress (1): 3.3 kB
+Progress (1): 6.8 kB
+Progress (1): 8.4 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/10/maven-shared-components-10.pom (8.4 kB at 256 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/9/maven-parent-9.pom
+Progress (1): 725 B
+Progress (1): 1.9 kB
+Progress (1): 4.3 kB
+Progress (1): 9.3 kB
+Progress (1): 13 kB 
+Progress (1): 15 kB
+Progress (1): 17 kB
+Progress (1): 23 kB
+Progress (1): 24 kB
+Progress (1): 29 kB
+Progress (1): 33 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/9/maven-parent-9.pom (33 kB at 938 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/4/apache-4.pom
+Progress (1): 790 B
+Progress (1): 849 B
+Progress (1): 2.1 kB
+Progress (1): 4.2 kB
+Progress (1): 4.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/4/apache-4.pom (4.5 kB at 150 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/2.0.6/maven-plugin-api-2.0.6.pom
+Progress (1): 847 B
+Progress (1): 894 B
+Progress (1): 1.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/2.0.6/maven-plugin-api-2.0.6.pom (1.5 kB at 52 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven/2.0.6/maven-2.0.6.pom
+Progress (1): 782 B
+Progress (1): 842 B
+Progress (1): 2.2 kB
+Progress (1): 4.6 kB
+Progress (1): 8.7 kB
+Progress (1): 9.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven/2.0.6/maven-2.0.6.pom (9.0 kB at 283 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/5/maven-parent-5.pom
+Progress (1): 755 B
+Progress (1): 813 B
+Progress (1): 2.2 kB
+Progress (1): 5.6 kB
+Progress (1): 8.7 kB
+Progress (1): 12 kB 
+Progress (1): 15 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/5/maven-parent-5.pom (15 kB at 381 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/3/apache-3.pom
+Progress (1): 812 B
+Progress (1): 908 B
+Progress (1): 2.4 kB
+Progress (1): 3.4 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/3/apache-3.pom (3.4 kB at 127 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-io/1.1/maven-shared-io-1.1.pom
+Progress (1): 813 B
+Progress (1): 875 B
+Progress (1): 3.0 kB
+Progress (1): 4.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-io/1.1/maven-shared-io-1.1.pom (4.1 kB at 140 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/8/maven-shared-components-8.pom
+Progress (1): 1.4 kB
+Progress (1): 2.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/8/maven-shared-components-8.pom (2.7 kB at 81 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/7/maven-parent-7.pom
+Progress (1): 751 B
+Progress (1): 2.0 kB
+Progress (1): 4.5 kB
+Progress (1): 8.0 kB
+Progress (1): 12 kB 
+Progress (1): 16 kB
+Progress (1): 19 kB
+Progress (1): 21 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/7/maven-parent-7.pom (21 kB at 518 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/2.0.2/maven-artifact-2.0.2.pom
+Progress (1): 765 B
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/2.0.2/maven-artifact-2.0.2.pom (765 B at 26 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven/2.0.2/maven-2.0.2.pom
+Progress (1): 903 B
+Progress (1): 3.6 kB
+Progress (1): 9.7 kB
+Progress (1): 13 kB 
+Progress (1): 13 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven/2.0.2/maven-2.0.2.pom (13 kB at 454 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/1.1/plexus-utils-1.1.pom
+Progress (1): 767 B
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/1.1/plexus-utils-1.1.pom (767 B at 20 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/1.0.4/plexus-1.0.4.pom
+Progress (1): 1.5 kB
+Progress (1): 4.6 kB
+Progress (1): 5.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/1.0.4/plexus-1.0.4.pom (5.7 kB at 185 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact-manager/2.0.2/maven-artifact-manager-2.0.2.pom
+Progress (1): 1.4 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact-manager/2.0.2/maven-artifact-manager-2.0.2.pom (1.4 kB at 41 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/2.0.2/maven-repository-metadata-2.0.2.pom
+Progress (1): 1.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/2.0.2/maven-repository-metadata-2.0.2.pom (1.3 kB at 44 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.0-alpha-9/plexus-container-default-1.0-alpha-9.pom
+Progress (1): 1.2 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.0-alpha-9/plexus-container-default-1.0-alpha-9.pom (1.2 kB at 39 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-containers/1.0.3/plexus-containers-1.0.3.pom
+Progress (1): 492 B
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-containers/1.0.3/plexus-containers-1.0.3.pom (492 B at 16 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/junit/junit/4.13.1/junit-4.13.1.pom
+Progress (1): 1.0 kB
+Progress (1): 3.3 kB
+Progress (1): 5.0 kB
+Progress (1): 7.1 kB
+Progress (1): 9.8 kB
+Progress (1): 13 kB 
+Progress (1): 15 kB
+Progress (1): 20 kB
+Progress (1): 23 kB
+Progress (1): 25 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/junit/junit/4.13.1/junit-4.13.1.pom (25 kB at 759 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.pom
+Progress (1): 766 B
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.pom (766 B at 26 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-parent/1.3/hamcrest-parent-1.3.pom
+Progress (1): 1.1 kB
+Progress (1): 2.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-parent/1.3/hamcrest-parent-1.3.pom (2.0 kB at 49 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/1.0.4/plexus-utils-1.0.4.pom
+Progress (1): 1.5 kB
+Progress (1): 4.4 kB
+Progress (1): 6.9 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/1.0.4/plexus-utils-1.0.4.pom (6.9 kB at 221 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/classworlds/classworlds/1.1-alpha-2/classworlds-1.1-alpha-2.pom
+Progress (1): 2.0 kB
+Progress (1): 3.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/classworlds/classworlds/1.1-alpha-2/classworlds-1.1-alpha-2.pom (3.1 kB at 92 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/wagon/wagon-provider-api/1.0-alpha-6/wagon-provider-api-1.0-alpha-6.pom
+Progress (1): 588 B
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/wagon/wagon-provider-api/1.0-alpha-6/wagon-provider-api-1.0-alpha-6.pom (588 B at 18 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/wagon/wagon/1.0-alpha-6/wagon-1.0-alpha-6.pom
+Progress (1): 1.2 kB
+Progress (1): 4.8 kB
+Progress (1): 6.4 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/wagon/wagon/1.0-alpha-6/wagon-1.0-alpha-6.pom (6.4 kB at 229 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/1.4.6/plexus-utils-1.4.6.pom
+Progress (1): 1.2 kB
+Progress (1): 2.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/1.4.6/plexus-utils-1.4.6.pom (2.3 kB at 49 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/1.5.6/plexus-utils-1.5.6.pom
+Progress (1): 1.4 kB
+Progress (1): 4.4 kB
+Progress (1): 5.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/1.5.6/plexus-utils-1.5.6.pom (5.3 kB at 177 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/1.0.12/plexus-1.0.12.pom
+Progress (1): 1.2 kB
+Progress (1): 4.1 kB
+Progress (1): 7.3 kB
+Progress (1): 9.8 kB
+Progress (1): 9.8 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/1.0.12/plexus-1.0.12.pom (9.8 kB at 233 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/3.0/maven-reporting-api-3.0.pom
+Progress (1): 816 B
+Progress (1): 2.4 kB
+Progress (1): 2.4 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/3.0/maven-reporting-api-3.0.pom (2.4 kB at 56 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/15/maven-shared-components-15.pom
+Progress (1): 770 B
+Progress (1): 2.9 kB
+Progress (1): 6.5 kB
+Progress (1): 9.1 kB
+Progress (1): 9.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/15/maven-shared-components-15.pom (9.3 kB at 301 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/16/maven-parent-16.pom
+Progress (1): 742 B
+Progress (1): 2.0 kB
+Progress (1): 6.6 kB
+Progress (1): 11 kB 
+Progress (1): 15 kB
+Progress (1): 17 kB
+Progress (1): 21 kB
+Progress (1): 23 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/16/maven-parent-16.pom (23 kB at 646 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/7/apache-7.pom
+Progress (1): 754 B
+Progress (1): 2.0 kB
+Progress (1): 3.7 kB
+Progress (1): 7.1 kB
+Progress (1): 11 kB 
+Progress (1): 14 kB
+Progress (1): 14 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/7/apache-7.pom (14 kB at 437 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.0/doxia-sink-api-1.0.pom
+Progress (1): 835 B
+Progress (1): 1.4 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.0/doxia-sink-api-1.0.pom (1.4 kB at 46 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia/1.0/doxia-1.0.pom
+Progress (1): 762 B
+Progress (1): 2.2 kB
+Progress (1): 5.7 kB
+Progress (1): 8.9 kB
+Progress (1): 9.6 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia/1.0/doxia-1.0.pom (9.6 kB at 292 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/10/maven-parent-10.pom
+Progress (1): 736 B
+Progress (1): 1.9 kB
+Progress (1): 6.2 kB
+Progress (1): 11 kB 
+Progress (1): 14 kB
+Progress (1): 16 kB
+Progress (1): 22 kB
+Progress (1): 25 kB
+Progress (1): 29 kB
+Progress (1): 32 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/10/maven-parent-10.pom (32 kB at 855 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.agent/0.8.8/org.jacoco.agent-0.8.8.pom
+Progress (1): 887 B
+Progress (1): 3.5 kB
+Progress (1): 3.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.agent/0.8.8/org.jacoco.agent-0.8.8.pom (3.5 kB at 113 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.core/0.8.8/org.jacoco.core-0.8.8.pom
+Progress (1): 895 B
+Progress (1): 2.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.core/0.8.8/org.jacoco.core-0.8.8.pom (2.1 kB at 69 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.2/asm-9.2.pom
+Progress (1): 1.3 kB
+Progress (1): 2.4 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.2/asm-9.2.pom (2.4 kB at 74 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.2/asm-commons-9.2.pom
+Progress (1): 1.1 kB
+Progress (1): 3.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.2/asm-commons-9.2.pom (3.0 kB at 106 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.2/asm-tree-9.2.pom
+Progress (1): 1.2 kB
+Progress (1): 2.6 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.2/asm-tree-9.2.pom (2.6 kB at 76 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.2/asm-analysis-9.2.pom
+Progress (1): 1.1 kB
+Progress (1): 2.6 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.2/asm-analysis-9.2.pom (2.6 kB at 90 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.report/0.8.8/org.jacoco.report-0.8.8.pom
+Progress (1): 900 B
+Progress (1): 1.9 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.report/0.8.8/org.jacoco.report-0.8.8.pom (1.9 kB at 57 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0.22/plexus-utils-3.0.22.jar
+Progress (1): 7.4/245 kB
+Progress (1): 8.2/245 kB
+Progress (1): 25/245 kB 
+Progress (1): 41/245 kB
+Progress (1): 49/245 kB
+Progress (1): 66/245 kB
+Progress (1): 82/245 kB
+Progress (1): 98/245 kB
+Progress (1): 115/245 kB
+Progress (1): 131/245 kB
+Progress (1): 139/245 kB
+Progress (1): 156/245 kB
+Progress (1): 172/245 kB
+Progress (1): 180/245 kB
+Progress (1): 188/245 kB
+Progress (1): 205/245 kB
+Progress (1): 221/245 kB
+Progress (1): 238/245 kB
+Progress (1): 245 kB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0.22/plexus-utils-3.0.22.jar (245 kB at 3.9 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/file-management/1.2.1/file-management-1.2.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/2.0.6/maven-plugin-api-2.0.6.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-io/1.1/maven-shared-io-1.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/2.0.2/maven-artifact-2.0.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact-manager/2.0.2/maven-artifact-manager-2.0.2.jar
+Progress (1): 7.7/13 kB
+Progress (1): 8.2/13 kB
+Progress (1): 13 kB    
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/2.0.6/maven-plugin-api-2.0.6.jar (13 kB at 314 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/2.0.2/maven-repository-metadata-2.0.2.jar
+Progress (1): 0.9/39 kB
+Progress (1): 2.3/39 kB
+Progress (1): 3.6/39 kB
+Progress (1): 5.0/39 kB
+Progress (1): 6.4/39 kB
+Progress (1): 7.7/39 kB
+Progress (1): 8.2/39 kB
+Progress (1): 9.6/39 kB
+Progress (1): 11/39 kB 
+Progress (1): 12/39 kB
+Progress (1): 14/39 kB
+Progress (1): 15/39 kB
+Progress (1): 16/39 kB
+Progress (1): 18/39 kB
+Progress (1): 19/39 kB
+Progress (1): 21/39 kB
+Progress (1): 22/39 kB
+Progress (1): 23/39 kB
+Progress (1): 25/39 kB
+Progress (1): 26/39 kB
+Progress (1): 27/39 kB
+Progress (1): 29/39 kB
+Progress (1): 30/39 kB
+Progress (1): 31/39 kB
+Progress (1): 33/39 kB
+Progress (1): 34/39 kB
+Progress (1): 36/39 kB
+Progress (1): 37/39 kB
+Progress (1): 38/39 kB
+Progress (1): 39 kB   
+Progress (2): 39 kB | 4.1/20 kB
+Progress (3): 39 kB | 4.1/20 kB | 0.9/38 kB
+Progress (3): 39 kB | 4.1/20 kB | 2.3/38 kB
+Progress (3): 39 kB | 4.1/20 kB | 3.6/38 kB
+Progress (3): 39 kB | 4.1/20 kB | 5.0/38 kB
+Progress (3): 39 kB | 20 kB | 5.0/38 kB    
+Progress (3): 39 kB | 20 kB | 6.4/38 kB
+Progress (3): 39 kB | 20 kB | 7.7/38 kB
+Progress (3): 39 kB | 20 kB | 8.2/38 kB
+Progress (3): 39 kB | 20 kB | 9.6/38 kB
+Progress (3): 39 kB | 20 kB | 11/38 kB 
+Progress (3): 39 kB | 20 kB | 12/38 kB
+Progress (3): 39 kB | 20 kB | 14/38 kB
+Progress (3): 39 kB | 20 kB | 15/38 kB
+Progress (3): 39 kB | 20 kB | 16/38 kB
+Progress (3): 39 kB | 20 kB | 18/38 kB
+Progress (3): 39 kB | 20 kB | 19/38 kB
+Progress (3): 39 kB | 20 kB | 21/38 kB
+Progress (3): 39 kB | 20 kB | 22/38 kB
+Progress (3): 39 kB | 20 kB | 23/38 kB
+Progress (3): 39 kB | 20 kB | 25/38 kB
+Progress (3): 39 kB | 20 kB | 26/38 kB
+Progress (3): 39 kB | 20 kB | 27/38 kB
+Progress (3): 39 kB | 20 kB | 29/38 kB
+Progress (3): 39 kB | 20 kB | 30/38 kB
+Progress (3): 39 kB | 20 kB | 31/38 kB
+Progress (3): 39 kB | 20 kB | 33/38 kB
+Progress (3): 39 kB | 20 kB | 34/38 kB
+Progress (3): 39 kB | 20 kB | 36/38 kB
+Progress (3): 39 kB | 20 kB | 37/38 kB
+Progress (3): 39 kB | 20 kB | 38 kB   
+                                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-repository-metadata/2.0.2/maven-repository-metadata-2.0.2.jar (20 kB at 277 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/wagon/wagon-provider-api/1.0-alpha-6/wagon-provider-api-1.0-alpha-6.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-io/1.1/maven-shared-io-1.1.jar (39 kB at 556 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.0-alpha-9/plexus-container-default-1.0-alpha-9.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/file-management/1.2.1/file-management-1.2.1.jar (38 kB at 494 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/junit/junit/4.13.1/junit-4.13.1.jar
+Progress (1): 0.9/49 kB
+Progress (1): 2.3/49 kB
+Progress (1): 3.6/49 kB
+Progress (1): 5.0/49 kB
+Progress (1): 6.4/49 kB
+Progress (1): 7.7/49 kB
+Progress (1): 9.1/49 kB
+Progress (1): 10/49 kB 
+Progress (1): 12/49 kB
+Progress (1): 13/49 kB
+Progress (1): 15/49 kB
+Progress (1): 16/49 kB
+Progress (1): 17/49 kB
+Progress (1): 19/49 kB
+Progress (1): 20/49 kB
+Progress (1): 21/49 kB
+Progress (1): 23/49 kB
+Progress (1): 24/49 kB
+Progress (1): 25/49 kB
+Progress (2): 25/49 kB | 0.9/78 kB
+Progress (2): 26/49 kB | 0.9/78 kB
+Progress (2): 27/49 kB | 0.9/78 kB
+Progress (2): 27/49 kB | 2.3/78 kB
+Progress (2): 29/49 kB | 2.3/78 kB
+Progress (2): 29/49 kB | 3.6/78 kB
+Progress (2): 30/49 kB | 3.6/78 kB
+Progress (2): 30/49 kB | 5.0/78 kB
+Progress (2): 31/49 kB | 5.0/78 kB
+Progress (2): 31/49 kB | 6.4/78 kB
+Progress (2): 33/49 kB | 6.4/78 kB
+Progress (2): 33/49 kB | 7.7/78 kB
+Progress (2): 34/49 kB | 7.7/78 kB
+Progress (2): 34/49 kB | 9.1/78 kB
+Progress (2): 36/49 kB | 9.1/78 kB
+Progress (2): 36/49 kB | 10/78 kB 
+Progress (2): 36/49 kB | 12/78 kB
+Progress (2): 37/49 kB | 12/78 kB
+Progress (2): 37/49 kB | 13/78 kB
+Progress (2): 38/49 kB | 13/78 kB
+Progress (2): 38/49 kB | 15/78 kB
+Progress (2): 40/49 kB | 15/78 kB
+Progress (2): 40/49 kB | 16/78 kB
+Progress (2): 41/49 kB | 16/78 kB
+Progress (2): 42/49 kB | 16/78 kB
+Progress (2): 42/49 kB | 17/78 kB
+Progress (2): 44/49 kB | 17/78 kB
+Progress (2): 44/49 kB | 19/78 kB
+Progress (2): 45/49 kB | 19/78 kB
+Progress (2): 45/49 kB | 20/78 kB
+Progress (2): 46/49 kB | 20/78 kB
+Progress (2): 48/49 kB | 20/78 kB
+Progress (2): 48/49 kB | 21/78 kB
+Progress (2): 49 kB | 21/78 kB   
+Progress (2): 49 kB | 23/78 kB
+Progress (2): 49 kB | 24/78 kB
+Progress (2): 49 kB | 25/78 kB
+Progress (2): 49 kB | 27/78 kB
+Progress (2): 49 kB | 28/78 kB
+Progress (2): 49 kB | 30/78 kB
+Progress (2): 49 kB | 31/78 kB
+Progress (2): 49 kB | 32/78 kB
+Progress (2): 49 kB | 34/78 kB
+Progress (2): 49 kB | 35/78 kB
+Progress (2): 49 kB | 36/78 kB
+Progress (2): 49 kB | 38/78 kB
+Progress (2): 49 kB | 39/78 kB
+Progress (2): 49 kB | 41/78 kB
+Progress (2): 49 kB | 42/78 kB
+Progress (2): 49 kB | 43/78 kB
+Progress (2): 49 kB | 45/78 kB
+Progress (2): 49 kB | 46/78 kB
+Progress (2): 49 kB | 47/78 kB
+Progress (2): 49 kB | 49/78 kB
+Progress (2): 49 kB | 50/78 kB
+Progress (2): 49 kB | 51/78 kB
+Progress (2): 49 kB | 53/78 kB
+Progress (2): 49 kB | 54/78 kB
+Progress (2): 49 kB | 56/78 kB
+Progress (2): 49 kB | 57/78 kB
+Progress (2): 49 kB | 61/78 kB
+                              
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact-manager/2.0.2/maven-artifact-manager-2.0.2.jar (49 kB at 552 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar
+Progress (1): 65/78 kB
+Progress (1): 70/78 kB
+Progress (1): 74/78 kB
+Progress (1): 78/78 kB
+Progress (1): 78 kB   
+Progress (2): 78 kB | 0.9/43 kB
+Progress (2): 78 kB | 2.3/43 kB
+Progress (2): 78 kB | 3.6/43 kB
+Progress (2): 78 kB | 5.0/43 kB
+Progress (2): 78 kB | 6.4/43 kB
+Progress (2): 78 kB | 7.7/43 kB
+Progress (2): 78 kB | 8.2/43 kB
+Progress (3): 78 kB | 8.2/43 kB | 0.9/383 kB
+Progress (3): 78 kB | 9.6/43 kB | 0.9/383 kB
+Progress (3): 78 kB | 11/43 kB | 0.9/383 kB 
+Progress (3): 78 kB | 11/43 kB | 2.3/383 kB
+Progress (3): 78 kB | 12/43 kB | 2.3/383 kB
+Progress (3): 78 kB | 12/43 kB | 3.6/383 kB
+Progress (3): 78 kB | 14/43 kB | 3.6/383 kB
+Progress (3): 78 kB | 14/43 kB | 5.0/383 kB
+Progress (3): 78 kB | 15/43 kB | 5.0/383 kB
+Progress (3): 78 kB | 15/43 kB | 6.4/383 kB
+Progress (3): 78 kB | 16/43 kB | 6.4/383 kB
+Progress (3): 78 kB | 16/43 kB | 7.7/383 kB
+Progress (3): 78 kB | 21/43 kB | 7.7/383 kB
+Progress (3): 78 kB | 21/43 kB | 9.1/383 kB
+Progress (3): 78 kB | 21/43 kB | 10/383 kB 
+Progress (3): 78 kB | 25/43 kB | 10/383 kB
+Progress (3): 78 kB | 25/43 kB | 12/383 kB
+Progress (3): 78 kB | 25/43 kB | 13/383 kB
+Progress (3): 78 kB | 25/43 kB | 15/383 kB
+Progress (3): 78 kB | 29/43 kB | 15/383 kB
+Progress (3): 78 kB | 29/43 kB | 15/383 kB
+Progress (3): 78 kB | 33/43 kB | 15/383 kB
+Progress (3): 78 kB | 33/43 kB | 20/383 kB
+Progress (3): 78 kB | 38/43 kB | 20/383 kB
+Progress (4): 78 kB | 38/43 kB | 20/383 kB | 7.7/195 kB
+Progress (4): 78 kB | 42/43 kB | 20/383 kB | 7.7/195 kB
+Progress (4): 78 kB | 42/43 kB | 24/383 kB | 7.7/195 kB
+Progress (4): 78 kB | 42/43 kB | 24/383 kB | 16/195 kB 
+Progress (4): 78 kB | 43 kB | 24/383 kB | 16/195 kB   
+Progress (4): 78 kB | 43 kB | 28/383 kB | 16/195 kB
+Progress (4): 78 kB | 43 kB | 28/383 kB | 25/195 kB
+Progress (4): 78 kB | 43 kB | 32/383 kB | 25/195 kB
+Progress (4): 78 kB | 43 kB | 37/383 kB | 25/195 kB
+Progress (4): 78 kB | 43 kB | 41/383 kB | 25/195 kB
+Progress (4): 78 kB | 43 kB | 41/383 kB | 41/195 kB
+Progress (4): 78 kB | 43 kB | 45/383 kB | 41/195 kB
+Progress (4): 78 kB | 43 kB | 49/383 kB | 41/195 kB
+Progress (4): 78 kB | 43 kB | 49/383 kB | 57/195 kB
+Progress (4): 78 kB | 43 kB | 54/383 kB | 57/195 kB
+Progress (4): 78 kB | 43 kB | 58/383 kB | 57/195 kB
+Progress (4): 78 kB | 43 kB | 62/383 kB | 57/195 kB
+Progress (4): 78 kB | 43 kB | 62/383 kB | 74/195 kB
+                                                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/2.0.2/maven-artifact-2.0.2.jar (78 kB at 762 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/classworlds/classworlds/1.1-alpha-2/classworlds-1.1-alpha-2.jar
+Progress (3): 43 kB | 62/383 kB | 90/195 kB
+                                           
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/wagon/wagon-provider-api/1.0-alpha-6/wagon-provider-api-1.0-alpha-6.jar (43 kB at 403 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/3.0/maven-reporting-api-3.0.jar
+Progress (2): 65/383 kB | 90/195 kB
+Progress (2): 65/383 kB | 106/195 kB
+Progress (2): 69/383 kB | 106/195 kB
+Progress (2): 73/383 kB | 106/195 kB
+Progress (2): 73/383 kB | 123/195 kB
+Progress (2): 77/383 kB | 123/195 kB
+Progress (2): 82/383 kB | 123/195 kB
+Progress (2): 82/383 kB | 139/195 kB
+Progress (2): 86/383 kB | 139/195 kB
+Progress (2): 90/383 kB | 139/195 kB
+Progress (2): 90/383 kB | 156/195 kB
+Progress (2): 94/383 kB | 156/195 kB
+Progress (2): 98/383 kB | 156/195 kB
+Progress (2): 103/383 kB | 156/195 kB
+Progress (2): 103/383 kB | 172/195 kB
+Progress (2): 107/383 kB | 172/195 kB
+Progress (2): 111/383 kB | 172/195 kB
+Progress (2): 115/383 kB | 172/195 kB
+Progress (2): 115/383 kB | 188/195 kB
+Progress (2): 120/383 kB | 188/195 kB
+Progress (2): 124/383 kB | 188/195 kB
+Progress (2): 124/383 kB | 195 kB    
+Progress (2): 128/383 kB | 195 kB
+Progress (3): 128/383 kB | 195 kB | 0.9/45 kB
+Progress (3): 128/383 kB | 195 kB | 2.3/45 kB
+Progress (3): 128/383 kB | 195 kB | 3.6/45 kB
+Progress (3): 128/383 kB | 195 kB | 5.0/45 kB
+Progress (3): 128/383 kB | 195 kB | 8.2/45 kB
+Progress (3): 128/383 kB | 195 kB | 12/45 kB 
+Progress (3): 128/383 kB | 195 kB | 17/45 kB
+Progress (3): 128/383 kB | 195 kB | 21/45 kB
+Progress (3): 128/383 kB | 195 kB | 25/45 kB
+Progress (3): 128/383 kB | 195 kB | 29/45 kB
+Progress (3): 128/383 kB | 195 kB | 33/45 kB
+Progress (3): 128/383 kB | 195 kB | 37/45 kB
+Progress (3): 128/383 kB | 195 kB | 41/45 kB
+Progress (3): 128/383 kB | 195 kB | 45 kB   
+Progress (3): 132/383 kB | 195 kB | 45 kB
+Progress (3): 137/383 kB | 195 kB | 45 kB
+Progress (3): 141/383 kB | 195 kB | 45 kB
+Progress (3): 145/383 kB | 195 kB | 45 kB
+Progress (3): 149/383 kB | 195 kB | 45 kB
+Progress (3): 153/383 kB | 195 kB | 45 kB
+Progress (3): 158/383 kB | 195 kB | 45 kB
+Progress (3): 162/383 kB | 195 kB | 45 kB
+                                         
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.0-alpha-9/plexus-container-default-1.0-alpha-9.jar (195 kB at 1.6 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.0/doxia-sink-api-1.0.jar
+Progress (2): 166/383 kB | 45 kB
+Progress (2): 170/383 kB | 45 kB
+Progress (2): 175/383 kB | 45 kB
+Progress (2): 179/383 kB | 45 kB
+Progress (2): 195/383 kB | 45 kB
+Progress (2): 196/383 kB | 45 kB
+Progress (2): 212/383 kB | 45 kB
+Progress (2): 228/383 kB | 45 kB
+                                
+Downloaded from central: https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar (45 kB at 360 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.agent/0.8.8/org.jacoco.agent-0.8.8-runtime.jar
+Progress (1): 245/383 kB
+Progress (2): 245/383 kB | 3.8/38 kB
+Progress (2): 245/383 kB | 8.0/38 kB
+Progress (2): 245/383 kB | 8.2/38 kB
+Progress (2): 245/383 kB | 12/38 kB 
+Progress (2): 245/383 kB | 17/38 kB
+Progress (2): 245/383 kB | 21/38 kB
+Progress (2): 245/383 kB | 25/38 kB
+Progress (2): 245/383 kB | 29/38 kB
+Progress (2): 245/383 kB | 34/38 kB
+Progress (2): 245/383 kB | 38 kB   
+Progress (2): 261/383 kB | 38 kB
+Progress (3): 261/383 kB | 38 kB | 3.2/11 kB
+Progress (3): 261/383 kB | 38 kB | 7.4/11 kB
+Progress (3): 261/383 kB | 38 kB | 11 kB    
+                                        
+Downloaded from central: https://repo.maven.apache.org/maven2/classworlds/classworlds/1.1-alpha-2/classworlds-1.1-alpha-2.jar (38 kB at 278 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.core/0.8.8/org.jacoco.core-0.8.8.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/3.0/maven-reporting-api-3.0.jar (11 kB at 80 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.2/asm-9.2.jar
+Progress (1): 278/383 kB
+Progress (1): 284/383 kB
+Progress (1): 300/383 kB
+Progress (1): 317/383 kB
+Progress (1): 333/383 kB
+Progress (1): 349/383 kB
+Progress (1): 366/383 kB
+Progress (1): 382/383 kB
+Progress (1): 383 kB    
+Progress (2): 383 kB | 3.8/10 kB
+Progress (2): 383 kB | 8.0/10 kB
+Progress (2): 383 kB | 10 kB    
+Progress (3): 383 kB | 10 kB | 7.7/293 kB
+Progress (3): 383 kB | 10 kB | 8.2/293 kB
+Progress (3): 383 kB | 10 kB | 16/293 kB 
+                                        
+Downloaded from central: https://repo.maven.apache.org/maven2/junit/junit/4.13.1/junit-4.13.1.jar (383 kB at 2.6 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.2/asm-commons-9.2.jar
+Progress (2): 10 kB | 33/293 kB
+                               
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.0/doxia-sink-api-1.0.jar (10 kB at 66 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.2/asm-analysis-9.2.jar
+Progress (1): 41/293 kB
+Progress (1): 57/293 kB
+Progress (1): 74/293 kB
+Progress (1): 90/293 kB
+Progress (2): 90/293 kB | 3.8/203 kB
+Progress (2): 106/293 kB | 3.8/203 kB
+Progress (2): 106/293 kB | 8.0/203 kB
+Progress (2): 106/293 kB | 8.2/203 kB
+Progress (2): 106/293 kB | 12/203 kB 
+Progress (2): 106/293 kB | 17/203 kB
+Progress (2): 123/293 kB | 17/203 kB
+Progress (2): 123/293 kB | 21/203 kB
+Progress (2): 123/293 kB | 25/203 kB
+Progress (2): 131/293 kB | 25/203 kB
+Progress (2): 131/293 kB | 29/203 kB
+Progress (2): 131/293 kB | 33/203 kB
+Progress (2): 139/293 kB | 33/203 kB
+Progress (2): 139/293 kB | 37/203 kB
+Progress (2): 139/293 kB | 41/203 kB
+Progress (2): 139/293 kB | 45/203 kB
+Progress (2): 139/293 kB | 50/203 kB
+Progress (2): 156/293 kB | 50/203 kB
+Progress (2): 172/293 kB | 50/203 kB
+Progress (2): 188/293 kB | 50/203 kB
+Progress (2): 205/293 kB | 50/203 kB
+Progress (2): 213/293 kB | 50/203 kB
+Progress (2): 229/293 kB | 50/203 kB
+Progress (2): 246/293 kB | 50/203 kB
+Progress (2): 254/293 kB | 50/203 kB
+Progress (2): 270/293 kB | 50/203 kB
+Progress (2): 287/293 kB | 50/203 kB
+Progress (2): 293 kB | 50/203 kB    
+Progress (2): 293 kB | 54/203 kB
+Progress (2): 293 kB | 58/203 kB
+Progress (2): 293 kB | 62/203 kB
+Progress (2): 293 kB | 66/203 kB
+Progress (2): 293 kB | 70/203 kB
+Progress (2): 293 kB | 74/203 kB
+Progress (3): 293 kB | 74/203 kB | 3.2/122 kB
+Progress (3): 293 kB | 74/203 kB | 7.4/122 kB
+Progress (3): 293 kB | 74/203 kB | 11/122 kB 
+Progress (3): 293 kB | 74/203 kB | 16/122 kB
+Progress (3): 293 kB | 74/203 kB | 20/122 kB
+Progress (3): 293 kB | 74/203 kB | 24/122 kB
+Progress (3): 293 kB | 78/203 kB | 24/122 kB
+Progress (3): 293 kB | 78/203 kB | 28/122 kB
+Progress (3): 293 kB | 82/203 kB | 28/122 kB
+Progress (3): 293 kB | 82/203 kB | 32/122 kB
+Progress (3): 293 kB | 87/203 kB | 32/122 kB
+Progress (3): 293 kB | 87/203 kB | 36/122 kB
+Progress (3): 293 kB | 87/203 kB | 40/122 kB
+Progress (3): 293 kB | 91/203 kB | 40/122 kB
+Progress (3): 293 kB | 91/203 kB | 45/122 kB
+Progress (3): 293 kB | 95/203 kB | 45/122 kB
+Progress (3): 293 kB | 95/203 kB | 49/122 kB
+Progress (3): 293 kB | 95/203 kB | 49/122 kB
+Progress (3): 293 kB | 95/203 kB | 53/122 kB
+Progress (3): 293 kB | 99/203 kB | 53/122 kB
+Progress (3): 293 kB | 99/203 kB | 58/122 kB
+Progress (3): 293 kB | 104/203 kB | 58/122 kB
+Progress (3): 293 kB | 104/203 kB | 61/122 kB
+Progress (3): 293 kB | 108/203 kB | 61/122 kB
+Progress (3): 293 kB | 112/203 kB | 61/122 kB
+Progress (3): 293 kB | 116/203 kB | 61/122 kB
+Progress (3): 293 kB | 121/203 kB | 61/122 kB
+Progress (3): 293 kB | 131/203 kB | 61/122 kB
+                                             
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.agent/0.8.8/org.jacoco.agent-0.8.8-runtime.jar (293 kB at 1.7 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.2/asm-tree-9.2.jar
+Progress (2): 131/203 kB | 65/122 kB
+Progress (2): 131/203 kB | 69/122 kB
+Progress (2): 131/203 kB | 73/122 kB
+Progress (2): 147/203 kB | 73/122 kB
+Progress (2): 147/203 kB | 77/122 kB
+Progress (2): 147/203 kB | 82/122 kB
+Progress (2): 147/203 kB | 86/122 kB
+Progress (2): 164/203 kB | 86/122 kB
+Progress (2): 164/203 kB | 102/122 kB
+Progress (2): 180/203 kB | 102/122 kB
+Progress (2): 180/203 kB | 119/122 kB
+Progress (2): 180/203 kB | 122 kB    
+Progress (2): 197/203 kB | 122 kB
+Progress (2): 203 kB | 122 kB    
+Progress (3): 203 kB | 122 kB | 4.2/73 kB
+Progress (3): 203 kB | 122 kB | 8.2/73 kB
+Progress (3): 203 kB | 122 kB | 12/73 kB 
+Progress (3): 203 kB | 122 kB | 17/73 kB
+Progress (3): 203 kB | 122 kB | 21/73 kB
+Progress (3): 203 kB | 122 kB | 25/73 kB
+Progress (3): 203 kB | 122 kB | 29/73 kB
+Progress (3): 203 kB | 122 kB | 33/73 kB
+Progress (3): 203 kB | 122 kB | 37/73 kB
+Progress (3): 203 kB | 122 kB | 41/73 kB
+Progress (3): 203 kB | 122 kB | 45/73 kB
+Progress (3): 203 kB | 122 kB | 50/73 kB
+Progress (3): 203 kB | 122 kB | 54/73 kB
+Progress (3): 203 kB | 122 kB | 58/73 kB
+                                        
+Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.2/asm-9.2.jar (122 kB at 663 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.report/0.8.8/org.jacoco.report-0.8.8.jar
+Progress (2): 203 kB | 62/73 kB
+                               
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.core/0.8.8/org.jacoco.core-0.8.8.jar (203 kB at 1.1 MB/s)
+Progress (2): 62/73 kB | 7.7/34 kB
+Progress (2): 62/73 kB | 7.7/34 kB
+Progress (2): 62/73 kB | 24/34 kB 
+Progress (2): 62/73 kB | 34 kB   
+                              
+Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.2/asm-analysis-9.2.jar (34 kB at 178 kB/s)
+Progress (1): 66/73 kB
+Progress (1): 70/73 kB
+Progress (1): 73 kB   
+Progress (2): 73 kB | 7.7/53 kB
+Progress (2): 73 kB | 16/53 kB 
+Progress (2): 73 kB | 32/53 kB
+Progress (2): 73 kB | 49/53 kB
+Progress (2): 73 kB | 53 kB   
+                           
+Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.2/asm-commons-9.2.jar (73 kB at 348 kB/s)
+Progress (2): 53 kB | 7.7/129 kB
+Progress (2): 53 kB | 16/129 kB 
+Progress (2): 53 kB | 32/129 kB
+Progress (2): 53 kB | 49/129 kB
+Progress (2): 53 kB | 65/129 kB
+Progress (2): 53 kB | 81/129 kB
+Progress (2): 53 kB | 98/129 kB
+                               
+Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.2/asm-tree-9.2.jar (53 kB at 248 kB/s)
+Progress (1): 114/129 kB
+Progress (1): 129 kB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.report/0.8.8/org.jacoco.report-0.8.8.jar (129 kB at 591 kB/s)
+[INFO] argLine set to -javaagent:C:\\Users\\monrely\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.8\\org.jacoco.agent-0.8.8-runtime.jar=destfile=D:\\University\\ODSOFT\\project\\base-project\\target\\jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ psoft-g1 ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 10 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ psoft-g1 ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 144 source files with javac [debug release 17] to target\classes
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/readermanagement/services/ReaderMapper.java:[26,28] Unmapped target properties: "enabled, authorities".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/readermanagement/services/ReaderMapper.java:[30,35] Unmapped target properties: "gdprConsent, marketingConsent, thirdPartySharingConsent, photoURI".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/readermanagement/api/ReaderViewMapper.java:[38,37] Unmapped target property: "quote".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/readermanagement/api/ReaderViewMapper.java:[41,38] Unmapped target properties: "email, fullName". Mapping from Collection element "ReaderDetails readerDetails" to "ReaderView readerView".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/readermanagement/api/ReaderViewMapper.java:[44,37] Unmapped target properties: "email, fullName". Mapping from property "ReaderDetails readerDetails" to "ReaderView readerView".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/usermanagement/services/EditUserMapper.java:[48,30] Unmapped target property: "enabled".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/usermanagement/services/EditUserMapper.java:[53,30] Unmapped target property: "enabled".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/configuration/SecurityConfig.java:[110,13] authorizeHttpRequests() in org.springframework.security.config.annotation.web.builders.HttpSecurity has been deprecated and marked for removal
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/configuration/SecurityConfig.java:[174,17] and() in org.springframework.security.config.annotation.web.configurers.AuthorizeHttpRequestsConfigurer.AuthorizationManagerRequestMatcherRegistry has been deprecated and marked for removal
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/configuration/SecurityConfig.java:[174,60] oauth2ResourceServer() in org.springframework.security.config.annotation.web.builders.HttpSecurity has been deprecated and marked for removal
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/configuration/SecurityConfig.java:[174,83] jwt() in org.springframework.security.config.annotation.web.configurers.oauth2.server.resource.OAuth2ResourceServerConfigurer has been deprecated and marked for removal
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ psoft-g1 ---
+[INFO] Copying 2 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ psoft-g1 ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 23 source files with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.1.2:test (default-test) @ psoft-g1 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running pt.psoft.g1.psoftg1.authormanagement.model.AuthorTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.542 s -- in pt.psoft.g1.psoftg1.authormanagement.model.AuthorTest
+[INFO] Running pt.psoft.g1.psoftg1.authormanagement.model.BioTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in pt.psoft.g1.psoftg1.authormanagement.model.BioTest
+[INFO] Running pt.psoft.g1.psoftg1.authormanagement.repository.AuthorRepositoryIntegrationTest
+01:22:32.845 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [pt.psoft.g1.psoftg1.authormanagement.repository.AuthorRepositoryIntegrationTest]: AuthorRepositoryIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+01:22:33.386 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration pt.psoft.g1.psoftg1.PsoftG1Application for test class pt.psoft.g1.psoftg1.authormanagement.repository.AuthorRepositoryIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-10T01:22:34.490Z  INFO 18292 --- [           main] .g.p.a.r.AuthorRepositoryIntegrationTest : Starting AuthorRepositoryIntegrationTest using Java 17.0.21.1 with PID 18292 (started by monrely in D:\University\ODSOFT\project\base-project)
+2026-12-10T01:22:34.494Z  INFO 18292 --- [           main] .g.p.a.r.AuthorRepositoryIntegrationTest : No active profile set, falling back to 1 default profile: "default"
+2026-12-10T01:22:35.805Z  INFO 18292 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-10T01:22:36.374Z  INFO 18292 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 549 ms. Found 9 JPA repository interfaces.
+2026-12-10T01:22:36.520Z  INFO 18292 --- [           main] beddedDataSourceBeanFactoryPostProcessor : Replacing 'dataSource' DataSource bean with embedded version
+2026-12-10T01:22:36.950Z  INFO 18292 --- [           main] o.s.j.d.e.EmbeddedDatabaseFactory        : Starting embedded database: url='jdbc:h2:mem:fff558a7-7ede-4880-a612-a7939a9ac776;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-12-10T01:22:37.724Z  INFO 18292 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-10T01:22:37.882Z  INFO 18292 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-12-10T01:22:37.955Z  INFO 18292 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-10T01:22:38.445Z  INFO 18292 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-10T01:22:38.575Z  WARN 18292 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-10T01:22:41.714Z  INFO 18292 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: create table author (author_number bigint not null, bio varchar(4096) not null, name varchar(150), version bigint not null, photo_id bigint, primary key (author_number))
+Hibernate: create table book (pk bigint not null, description varchar(4096), isbn varchar(16), title varchar(128), version bigint, photo_id bigint, genre_pk bigint not null, primary key (pk))
+Hibernate: create table book_authors (book_pk bigint not null, authors_author_number bigint not null)
+Hibernate: create table fine (pk bigint not null, cents_value integer not null, fine_value_per_day_in_cents integer, lending_pk bigint not null, primary key (pk))
+Hibernate: create table forbidden_name (pk bigint not null, forbidden_name varchar(255) not null, primary key (pk))
+Hibernate: create table genre (pk bigint not null, genre varchar(100) not null, primary key (pk))
+Hibernate: create table lending (pk bigint not null, commentary varchar(1024), fine_value_per_day_in_cents integer not null, lending_number varchar(32), limit_date date not null, returned_date date, start_date date not null, version bigint not null, book_pk bigint not null, reader_details_pk bigint not null, primary key (pk))
+Hibernate: create table photo (pk bigint not null, photo_file varchar(255) not null, primary key (pk))
+Hibernate: create table reader_details (pk bigint not null, birth_date date not null, gdpr_consent boolean, marketing_consent boolean, phone_number varchar(255), reader_number varchar(255), third_party_sharing_consent boolean, version bigint, photo_id bigint, reader_user_id bigint, primary key (pk))
+Hibernate: create table reader_details_interest_list (reader_details_pk bigint not null, interest_list_pk bigint not null)
+Hibernate: create table t_user (dtype varchar(31) not null, user_id bigint not null, created_at timestamp(6) not null, created_by varchar(255) not null, enabled boolean not null, modified_at timestamp(6) not null, modified_by varchar(255) not null, name varchar(150), password varchar(255) not null, username varchar(255) not null, version bigint, primary key (user_id))
+Hibernate: create table user_authorities (user_user_id bigint not null, authorities varbinary(255))
+Hibernate: alter table if exists author drop constraint if exists UK_8ohfehogmsk0lvd215had37h1
+Hibernate: alter table if exists author add constraint UK_8ohfehogmsk0lvd215had37h1 unique (photo_id)
+Hibernate: alter table if exists book drop constraint if exists uc_book_isbn
+Hibernate: alter table if exists book add constraint uc_book_isbn unique (isbn)
+Hibernate: alter table if exists book drop constraint if exists UK_iht4edf5qjsosvs5wh329vsis
+Hibernate: alter table if exists book add constraint UK_iht4edf5qjsosvs5wh329vsis unique (photo_id)
+Hibernate: alter table if exists fine drop constraint if exists UK_i5vn483xq5sb1ulcusavk5hnc
+Hibernate: alter table if exists fine add constraint UK_i5vn483xq5sb1ulcusavk5hnc unique (lending_pk)
+Hibernate: alter table if exists genre drop constraint if exists UK_89b48lwadspmkos0rx7hidlty
+Hibernate: alter table if exists genre add constraint UK_89b48lwadspmkos0rx7hidlty unique (genre)
+Hibernate: alter table if exists lending drop constraint if exists UKb1kindqejxfb0yx241lm29e2n
+Hibernate: alter table if exists lending add constraint UKb1kindqejxfb0yx241lm29e2n unique (lending_number)
+Hibernate: alter table if exists reader_details drop constraint if exists UK_7cbncm4p1o5bxhttg848dl5dc
+Hibernate: alter table if exists reader_details add constraint UK_7cbncm4p1o5bxhttg848dl5dc unique (photo_id)
+Hibernate: alter table if exists reader_details drop constraint if exists UK_b2x6thvymexlbt9itvundg84p
+Hibernate: alter table if exists reader_details add constraint UK_b2x6thvymexlbt9itvundg84p unique (reader_user_id)
+Hibernate: alter table if exists t_user drop constraint if exists UK_jhib4legehrm4yscx9t3lirqi
+Hibernate: alter table if exists t_user add constraint UK_jhib4legehrm4yscx9t3lirqi unique (username)
+Hibernate: create sequence author_seq start with 1 increment by 50
+Hibernate: create sequence book_seq start with 1 increment by 50
+Hibernate: create sequence fine_seq start with 1 increment by 50
+Hibernate: create sequence forbidden_name_seq start with 1 increment by 50
+Hibernate: create sequence genre_seq start with 1 increment by 50
+Hibernate: create sequence lending_seq start with 1 increment by 50
+Hibernate: create sequence photo_seq start with 1 increment by 50
+Hibernate: create sequence reader_details_seq start with 1 increment by 50
+Hibernate: create sequence t_user_seq start with 1 increment by 50
+Hibernate: alter table if exists author add constraint FKlcc5qir879nsu8vjhfflfl3vm foreign key (photo_id) references photo
+Hibernate: alter table if exists book add constraint FKc4kkvusmioiqpnhuhic8wsjsv foreign key (photo_id) references photo
+Hibernate: alter table if exists book add constraint FKb2b9ofh06sbwdxvvhepcec7 foreign key (genre_pk) references genre
+Hibernate: alter table if exists book_authors add constraint FKkhnivov03734cv65f093rbnqk foreign key (authors_author_number) references author
+Hibernate: alter table if exists book_authors add constraint FKey9jk2is5wfykignfdwiqcnh3 foreign key (book_pk) references book
+Hibernate: alter table if exists fine add constraint FK86ehbbpfbm1rowx2ef2npe6iu foreign key (lending_pk) references lending
+Hibernate: alter table if exists lending add constraint FKpg16261b2ws5fy4qblkhog13a foreign key (book_pk) references book
+Hibernate: alter table if exists lending add constraint FKt045xcbmbhiyrxpucs8csbrrm foreign key (reader_details_pk) references reader_details
+Hibernate: alter table if exists reader_details add constraint FKarvajm1nx7uca9462u5cswosy foreign key (photo_id) references photo
+Hibernate: alter table if exists reader_details add constraint FKcwr89cy78vobvmxriafrr0elc foreign key (reader_user_id) references t_user
+Hibernate: alter table if exists reader_details_interest_list add constraint FKs5hbn8qk95hlivueobu34p78r foreign key (interest_list_pk) references genre
+Hibernate: alter table if exists reader_details_interest_list add constraint FK4s9ktg7b14jstci1r8sspj99 foreign key (reader_details_pk) references reader_details
+Hibernate: alter table if exists user_authorities add constraint FKg3ms6twsd5wemq30u2bvhj7if foreign key (user_user_id) references t_user
+2026-12-10T01:22:41.917Z  INFO 18292 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-10T01:22:42.714Z  INFO 18292 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-10T01:22:45.467Z  INFO 18292 --- [           main] .g.p.a.r.AuthorRepositoryIntegrationTest : Started AuthorRepositoryIntegrationTest in 11.829 seconds (process running for 15.871)
+mvnw.cmd : OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classp
+ath has been appended
+At line:1 char:574
++ ... on.CultureInfo]::new('en-US'); & .\mvnw.cmd clean verify *>&1 | Out-F ...
++                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (OpenJDK 64-Bit ...s been appended:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Hibernate: select next value for author_seq
+Hibernate: insert into author (bio,name,photo_id,version,author_number) values (?,?,?,?,?)
+Hibernate: select a1_0.author_number,a1_0.bio,a1_0.name,a1_0.photo_id,a1_0.version from author a1_0 where a1_0.name=?
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.78 s -- in pt.psoft.g1.psoftg1.authormanagement.repository.AuthorRepositoryIntegrationTest
+[INFO] Running pt.psoft.g1.psoftg1.authormanagement.services.AuthorServiceImplIntegrationTest
+2026-12-10T01:22:46.992Z  INFO 18292 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [pt.psoft.g1.psoftg1.authormanagement.services.AuthorServiceImplIntegrationTest]: AuthorServiceImplIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-10T01:22:47.021Z  INFO 18292 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration pt.psoft.g1.psoftg1.PsoftG1Application for test class pt.psoft.g1.psoftg1.authormanagement.services.AuthorServiceImplIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-10T01:22:47.088Z  INFO 18292 --- [           main] g.p.a.s.AuthorServiceImplIntegrationTest : Starting AuthorServiceImplIntegrationTest using Java 17.0.21.1 with PID 18292 (started by monrely in D:\University\ODSOFT\project\base-project)
+2026-12-10T01:22:47.088Z  INFO 18292 --- [           main] g.p.a.s.AuthorServiceImplIntegrationTest : No active profile set, falling back to 1 default profile: "default"
+2026-12-10T01:22:48.401Z  INFO 18292 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-10T01:22:48.498Z  INFO 18292 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 93 ms. Found 9 JPA repository interfaces.
+2026-12-10T01:22:50.342Z  INFO 18292 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-10T01:22:50.353Z  INFO 18292 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-10T01:22:50.370Z  INFO 18292 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-10T01:22:50.391Z  INFO 18292 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-10T01:22:50.501Z  INFO 18292 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn5: url=jdbc:h2:mem:testdb user=MYSQLUSER
+2026-12-10T01:22:50.533Z  INFO 18292 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-10T01:22:50.581Z  WARN 18292 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-10T01:22:51.428Z  INFO 18292 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-10T01:22:51.502Z  INFO 18292 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-10T01:22:55.685Z  WARN 18292 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-10T01:22:57.931Z  INFO 18292 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3f883b2c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@487484a4, org.springframework.security.web.context.SecurityContextHolderFilter@587a0835, org.springframework.security.web.header.HeaderWriterFilter@54cdbbdc, org.springframework.web.filter.CorsFilter@321e6634, org.springframework.security.web.authentication.logout.LogoutFilter@656d35ae, org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter@24287e1f, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@54d724cb, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3b2f0b96, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@606a1086, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2fcbc333, org.springframework.security.web.session.SessionManagementFilter@d520e9e, org.springframework.security.web.access.ExceptionTranslationFilter@8ca5fdb, org.springframework.security.web.access.intercept.AuthorizationFilter@288b93a1]
+2026-12-10T01:22:59.782Z  INFO 18292 --- [           main] g.p.a.s.AuthorServiceImplIntegrationTest : Started AuthorServiceImplIntegrationTest in 12.734 seconds (process running for 30.184)
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 13.01 s -- in pt.psoft.g1.psoftg1.authormanagement.services.AuthorServiceImplIntegrationTest
+[INFO] Running pt.psoft.g1.psoftg1.bookmanagement.model.BookTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.038 s -- in pt.psoft.g1.psoftg1.bookmanagement.model.BookTest
+[INFO] Running pt.psoft.g1.psoftg1.bookmanagement.model.DescriptionTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in pt.psoft.g1.psoftg1.bookmanagement.model.DescriptionTest
+[INFO] Running pt.psoft.g1.psoftg1.bookmanagement.model.IsbnTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in pt.psoft.g1.psoftg1.bookmanagement.model.IsbnTest
+[INFO] Running pt.psoft.g1.psoftg1.bookmanagement.model.TitleTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in pt.psoft.g1.psoftg1.bookmanagement.model.TitleTest
+[INFO] Running pt.psoft.g1.psoftg1.genremanagement.model.GenreTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in pt.psoft.g1.psoftg1.genremanagement.model.GenreTest
+[INFO] Running pt.psoft.g1.psoftg1.lendingmanagement.model.LendingNumberTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 s -- in pt.psoft.g1.psoftg1.lendingmanagement.model.LendingNumberTest
+[INFO] Running pt.psoft.g1.psoftg1.lendingmanagement.model.LendingTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.203 s -- in pt.psoft.g1.psoftg1.lendingmanagement.model.LendingTest
+[INFO] Running pt.psoft.g1.psoftg1.lendingmanagement.repositories.LendingRepositoryIntegrationTest
+2026-12-10T01:23:00.353Z  INFO 18292 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [pt.psoft.g1.psoftg1.lendingmanagement.repositories.LendingRepositoryIntegrationTest]: LendingRepositoryIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-10T01:23:00.402Z  INFO 18292 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration pt.psoft.g1.psoftg1.PsoftG1Application for test class pt.psoft.g1.psoftg1.lendingmanagement.repositories.LendingRepositoryIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-10T01:23:00.446Z  INFO 18292 --- [           main] g.p.l.r.LendingRepositoryIntegrationTest : Starting LendingRepositoryIntegrationTest using Java 17.0.21.1 with PID 18292 (started by monrely in D:\University\ODSOFT\project\base-project)
+2026-12-10T01:23:00.446Z  INFO 18292 --- [           main] g.p.l.r.LendingRepositoryIntegrationTest : No active profile set, falling back to 1 default profile: "default"
+2026-12-10T01:23:01.099Z  INFO 18292 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-10T01:23:01.214Z  INFO 18292 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 116 ms. Found 9 JPA repository interfaces.
+2026-12-10T01:23:01.430Z  INFO 18292 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-10T01:23:01.432Z  INFO 18292 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-10T01:23:01.444Z  INFO 18292 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-10T01:23:01.445Z  INFO 18292 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-10T01:23:01.446Z  INFO 18292 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn15: url=jdbc:h2:mem:testdb user=MYSQLUSER
+2026-12-10T01:23:01.446Z  INFO 18292 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-10T01:23:01.446Z  WARN 18292 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-10T01:23:01.994Z  INFO 18292 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-10T01:23:02.112Z  INFO 18292 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-10T01:23:02.840Z  WARN 18292 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-10T01:23:03.306Z  INFO 18292 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@20a88c9d, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4faf166e, org.springframework.security.web.context.SecurityContextHolderFilter@5eed1a62, org.springframework.security.web.header.HeaderWriterFilter@1d04ef4f, org.springframework.web.filter.CorsFilter@1dcf9bd8, org.springframework.security.web.authentication.logout.LogoutFilter@74f85bd6, org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter@7f38776c, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@1ec83e36, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@391a1881, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@3def67a, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@10c9b823, org.springframework.security.web.session.SessionManagementFilter@19db068f, org.springframework.security.web.access.ExceptionTranslationFilter@2a99b137, org.springframework.security.web.access.intercept.AuthorizationFilter@2858e600]
+2026-12-10T01:23:03.673Z  INFO 18292 --- [           main] g.p.l.r.LendingRepositoryIntegrationTest : Started LendingRepositoryIntegrationTest in 3.263 seconds (process running for 34.077)
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.438 s -- in pt.psoft.g1.psoftg1.lendingmanagement.repositories.LendingRepositoryIntegrationTest
+[INFO] Running pt.psoft.g1.psoftg1.lendingmanagement.services.LendingServiceImplTest
+2026-12-10T01:23:05.795Z  INFO 18292 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [pt.psoft.g1.psoftg1.lendingmanagement.services.LendingServiceImplTest]: LendingServiceImplTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-10T01:23:05.820Z  INFO 18292 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration pt.psoft.g1.psoftg1.PsoftG1Application for test class pt.psoft.g1.psoftg1.lendingmanagement.services.LendingServiceImplTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.576 s -- in pt.psoft.g1.psoftg1.lendingmanagement.services.LendingServiceImplTest
+[INFO] Running pt.psoft.g1.psoftg1.PsoftG1ApplicationTests
+2026-12-10T01:23:06.370Z  INFO 18292 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [pt.psoft.g1.psoftg1.PsoftG1ApplicationTests]: PsoftG1ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-10T01:23:06.381Z  INFO 18292 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration pt.psoft.g1.psoftg1.PsoftG1Application for test class pt.psoft.g1.psoftg1.PsoftG1ApplicationTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in pt.psoft.g1.psoftg1.PsoftG1ApplicationTests
+[INFO] Running pt.psoft.g1.psoftg1.readermanagement.model.BirthDateTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in pt.psoft.g1.psoftg1.readermanagement.model.BirthDateTest
+[INFO] Running pt.psoft.g1.psoftg1.readermanagement.model.PhoneNumberTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in pt.psoft.g1.psoftg1.readermanagement.model.PhoneNumberTest
+[INFO] Running pt.psoft.g1.psoftg1.readermanagement.model.ReaderTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.322 s -- in pt.psoft.g1.psoftg1.readermanagement.model.ReaderTest
+[INFO] Running pt.psoft.g1.psoftg1.shared.model.NameTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 s -- in pt.psoft.g1.psoftg1.shared.model.NameTest
+[INFO] Running pt.psoft.g1.psoftg1.shared.model.PhotoTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in pt.psoft.g1.psoftg1.shared.model.PhotoTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 102, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.3.0:jar (default-jar) @ psoft-g1 ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/file-management/3.1.0/file-management-3.1.0.pom
+Progress (1): 794 B
+Progress (1): 2.2 kB
+Progress (1): 4.4 kB
+Progress (1): 4.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/file-management/3.1.0/file-management-3.1.0.pom (4.5 kB at 112 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/36/maven-shared-components-36.pom
+Progress (1): 781 B
+Progress (1): 2.3 kB
+Progress (1): 4.5 kB
+Progress (1): 4.9 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/36/maven-shared-components-36.pom (4.9 kB at 140 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.3.0/plexus-utils-3.3.0.pom
+Progress (1): 801 B
+Progress (1): 2.6 kB
+Progress (1): 4.9 kB
+Progress (1): 5.2 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.3.0/plexus-utils-3.3.0.pom (5.2 kB at 185 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/3.6.0/maven-archiver-3.6.0.pom
+Progress (1): 796 B
+Progress (1): 2.2 kB
+Progress (1): 3.9 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/3.6.0/maven-archiver-3.6.0.pom (3.9 kB at 80 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.4.0/plexus-io-3.4.0.pom
+Progress (1): 1.2 kB
+Progress (1): 3.8 kB
+Progress (1): 6.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.4.0/plexus-io-3.4.0.pom (6.0 kB at 163 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.4.0/plexus-archiver-4.4.0.pom
+Progress (1): 1.2 kB
+Progress (1): 4.0 kB
+Progress (1): 6.2 kB
+Progress (1): 6.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.4.0/plexus-archiver-4.4.0.pom (6.3 kB at 216 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/iq80/snappy/snappy/0.4/snappy-0.4.pom
+Progress (1): 1.2 kB
+Progress (1): 3.7 kB
+Progress (1): 8.5 kB
+Progress (1): 12 kB 
+Progress (1): 15 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/iq80/snappy/snappy/0.4/snappy-0.4.pom (15 kB at 346 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.9/xz-1.9.pom
+Progress (1): 1.1 kB
+Progress (1): 2.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.9/xz-1.9.pom (2.0 kB at 58 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.4.2/plexus-utils-3.4.2.pom
+Progress (1): 729 B
+Progress (1): 2.3 kB
+Progress (1): 4.7 kB
+Progress (1): 8.2 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.4.2/plexus-utils-3.4.2.pom (8.2 kB at 235 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/8/plexus-8.pom
+Progress (1): 696 B
+Progress (1): 2.7 kB
+Progress (1): 6.4 kB
+Progress (1): 9.2 kB
+Progress (1): 11 kB 
+Progress (1): 15 kB
+Progress (1): 20 kB
+Progress (1): 24 kB
+Progress (1): 25 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/8/plexus-8.pom (25 kB at 909 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/file-management/3.1.0/file-management-3.1.0.jar
+Progress (1): 7.4/36 kB
+Progress (1): 8.2/36 kB
+Progress (1): 25/36 kB 
+Progress (1): 36 kB   
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/file-management/3.1.0/file-management-3.1.0.jar (36 kB at 1.2 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/3.6.0/maven-archiver-3.6.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.4.0/plexus-io-3.4.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.4.0/plexus-archiver-4.4.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/iq80/snappy/snappy/0.4/snappy-0.4.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.9/xz-1.9.jar
+Progress (1): 7.7/211 kB
+Progress (1): 8.2/211 kB
+Progress (1): 25/211 kB 
+Progress (1): 33/211 kB
+Progress (1): 49/211 kB
+Progress (1): 66/211 kB
+Progress (2): 66/211 kB | 3.8/79 kB
+Progress (2): 74/211 kB | 3.8/79 kB
+Progress (2): 74/211 kB | 8.0/79 kB
+Progress (2): 74/211 kB | 12/79 kB 
+Progress (2): 74/211 kB | 12/79 kB
+Progress (2): 74/211 kB | 17/79 kB
+Progress (2): 90/211 kB | 17/79 kB
+Progress (2): 90/211 kB | 21/79 kB
+Progress (2): 90/211 kB | 25/79 kB
+Progress (2): 90/211 kB | 29/79 kB
+Progress (2): 106/211 kB | 29/79 kB
+Progress (2): 123/211 kB | 29/79 kB
+Progress (2): 123/211 kB | 45/79 kB
+Progress (2): 131/211 kB | 45/79 kB
+Progress (2): 147/211 kB | 45/79 kB
+Progress (2): 147/211 kB | 61/79 kB
+Progress (2): 164/211 kB | 61/79 kB
+Progress (2): 172/211 kB | 61/79 kB
+Progress (2): 172/211 kB | 78/79 kB
+Progress (3): 172/211 kB | 78/79 kB | 3.2/58 kB
+Progress (3): 172/211 kB | 79 kB | 3.2/58 kB   
+Progress (4): 172/211 kB | 79 kB | 3.2/58 kB | 7.7/26 kB
+Progress (4): 188/211 kB | 79 kB | 3.2/58 kB | 7.7/26 kB
+Progress (4): 188/211 kB | 79 kB | 3.2/58 kB | 8.2/26 kB
+Progress (4): 188/211 kB | 79 kB | 20/58 kB | 8.2/26 kB 
+Progress (4): 205/211 kB | 79 kB | 20/58 kB | 8.2/26 kB
+Progress (4): 205/211 kB | 79 kB | 20/58 kB | 25/26 kB 
+Progress (4): 205/211 kB | 79 kB | 28/58 kB | 25/26 kB
+Progress (4): 205/211 kB | 79 kB | 28/58 kB | 26 kB   
+Progress (4): 211 kB | 79 kB | 28/58 kB | 26 kB    
+Progress (4): 211 kB | 79 kB | 44/58 kB | 26 kB
+Progress (4): 211 kB | 79 kB | 58 kB | 26 kB   
+Progress (5): 211 kB | 79 kB | 58 kB | 26 kB | 7.7/116 kB
+Progress (5): 211 kB | 79 kB | 58 kB | 26 kB | 11/116 kB 
+                                                        
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/3.6.0/maven-archiver-3.6.0.jar (26 kB at 547 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.4.2/plexus-utils-3.4.2.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.4.0/plexus-io-3.4.0.jar (79 kB at 1.7 MB/s)
+Progress (3): 211 kB | 58 kB | 28/116 kB
+Progress (3): 211 kB | 58 kB | 44/116 kB
+Progress (3): 211 kB | 58 kB | 61/116 kB
+                                        
+Downloaded from central: https://repo.maven.apache.org/maven2/org/iq80/snappy/snappy/0.4/snappy-0.4.jar (58 kB at 1.2 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.4.0/plexus-archiver-4.4.0.jar (211 kB at 4.2 MB/s)
+Progress (1): 77/116 kB
+Progress (1): 93/116 kB
+Progress (1): 110/116 kB
+Progress (1): 116 kB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.9/xz-1.9.jar (116 kB at 1.9 MB/s)
+Progress (1): 7.7/267 kB
+Progress (1): 11/267 kB 
+Progress (1): 28/267 kB
+Progress (1): 44/267 kB
+Progress (1): 61/267 kB
+Progress (1): 77/267 kB
+Progress (1): 93/267 kB
+Progress (1): 110/267 kB
+Progress (1): 115/267 kB
+Progress (1): 131/267 kB
+Progress (1): 147/267 kB
+Progress (1): 164/267 kB
+Progress (1): 180/267 kB
+Progress (1): 197/267 kB
+Progress (1): 213/267 kB
+Progress (1): 229/267 kB
+Progress (1): 246/267 kB
+Progress (1): 262/267 kB
+Progress (1): 267 kB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.4.2/plexus-utils-3.4.2.jar (267 kB at 2.6 MB/s)
+[INFO] Building jar: D:\University\ODSOFT\project\base-project\target\psoft-g1-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:3.2.5:repackage (repackage) @ psoft-g1 ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-jcl/6.0.10/spring-jcl-6.0.10.pom
+Progress (1): 1.1 kB
+Progress (1): 1.8 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-jcl/6.0.10/spring-jcl-6.0.10.pom (1.8 kB at 54 kB/s)
+[INFO] Replacing main artifact D:\University\ODSOFT\project\base-project\target\psoft-g1-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to D:\University\ODSOFT\project\base-project\target\psoft-g1-0.0.1-SNAPSHOT.jar.original
+[INFO] 
+[INFO] --- jacoco:0.8.8:report (default-report) @ psoft-g1 ---
+[INFO] Loading execution data file D:\University\ODSOFT\project\base-project\target\jacoco.exec
+[INFO] Analyzed bundle 'psoft-g1' with 139 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:01 min
+[INFO] Finished at: 2026-12-10T01:23:11Z
+[INFO] ------------------------------------------------------------------------
