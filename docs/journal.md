@@ -12,7 +12,7 @@ Fixed the wrapper by adding `.mvn/wrapper/maven-wrapper.properties`
 every run, ~37 s average. Baseline captured in `results.md`.
 
 ## 2026-12-10 — session 3
-Reviewed earlier work against the assignment PDF and evaluation criteria.
-Found that tag `base` existed only locally — pushed it to GitHub. Added
-JaCoCo 0.8.8 (same version as the course example project) and captured
-baseline coverage in `results.md`.
+Pushed tag `base` to GitHub (it was only local). Added JaCoCo 0.8.8 to
+`pom.xml`, ran `./mvnw.cmd clean verify` — 102 tests pass, 19.5 % line and
+4.5 % branch coverage. Added PMD 3.28.0 (quickstart ruleset) with CPD —
+232 violations, 1 duplication. Baselines captured in `results.md`.

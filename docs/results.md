@@ -26,6 +26,21 @@ counted, no exclusions. Evidence: `evidence/10` (build log),
 | Line coverage   | 19.5 % (558 / 2868) |
 | Branch coverage | 4.5 % (117 / 2579) |
 
+Re-measured in the PMD run (`evidence/12`): identical values.
+
+### Static analysis (PMD 7.17.0, maven-pmd-plugin 3.28.0)
+
+Same `./mvnw.cmd clean verify` command; PMD `quickstart` ruleset
+(123 rules); main code only, MapStruct-generated sources excluded.
+Evidence: `evidence/12` (build log), `evidence/13` (PMD report),
+`evidence/14` (CPD report).
+
+| Metric | Value |
+|---|---|
+| PMD violations                | 232 (in 63 files) |
+| — by priority 1 / 2 / 3 / 4   | 4 / 10 / 161 / 57 |
+| CPD duplications              | 1 (10 lines) |
+
 ## Improved
 
 *TBD — fill in after each improvement (coverage tooling, CI pipeline, etc.).*
