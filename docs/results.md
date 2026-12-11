@@ -41,6 +41,20 @@ Evidence: `evidence/12` (build log), `evidence/13` (PMD report),
 | — by priority 1 / 2 / 3 / 4   | 4 / 10 / 161 / 57 |
 | CPD duplications              | 1 (10 lines) |
 
+### Mutation testing (PIT 1.30.2, pitest-junit5-plugin 1.2.3)
+
+One `./mvnw.cmd clean test-compile org.pitest:pitest-maven:mutationCoverage`
+run on the same machine; default settings (all classes, default mutators,
+1 thread). Evidence: `evidence/15` (log), `evidence/16` (mutation report).
+
+| Metric | Value |
+|---|---|
+| Mutants generated                    | 3131 |
+| Killed / survived / no coverage      | 151 / 87 / 2893 |
+| Mutation score (killed / generated)  | 4.8 % |
+| Test strength (killed / covered)     | 63.4 % |
+| Run time (whole command, single run) | 12 min 05 s |
+
 ## Improved
 
 *TBD — fill in after each improvement (coverage tooling, CI pipeline, etc.).*

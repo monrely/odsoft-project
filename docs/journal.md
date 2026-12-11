@@ -16,3 +16,7 @@ Pushed tag `base` to GitHub (it was only local). Added JaCoCo 0.8.8 to
 `pom.xml`, ran `./mvnw.cmd clean verify` — 102 tests pass, 19.5 % line and
 4.5 % branch coverage. Added PMD 3.28.0 (quickstart ruleset) with CPD —
 232 violations, 1 duplication. Baselines captured in `results.md`.
+
+## 2026-12-11 — session 4
+Added PIT 1.30.2 (pitest-junit5-plugin 1.2.3) to `pom.xml`, run separately
+from the build. Default run: 3131 mutants, 151 killed (4.8 %), ~12 min.
