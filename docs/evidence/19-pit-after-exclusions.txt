@@ -1,0 +1,214 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< pt.psoft.g1:psoft-g1 >------------------------
+[INFO] Building psoft-g1 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ psoft-g1 ---
+[INFO] Deleting D:\University\ODSOFT\project\base-project\target
+[INFO] 
+[INFO] --- jacoco:0.8.8:prepare-agent (default-prepare-agent) @ psoft-g1 ---
+[INFO] argLine set to -javaagent:C:\\Users\\monrely\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.8\\org.jacoco.agent-0.8.8-runtime.jar=destfile=D:\\University\\ODSOFT\\project\\base-project\\target\\jacoco.exec,excludes=**/*MapperImpl.class:pt/psoft/g1/psoftg1/bootstrapping/**
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ psoft-g1 ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 10 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ psoft-g1 ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 144 source files with javac [debug release 17] to target\classes
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/readermanagement/services/ReaderMapper.java:[26,28] Unmapped target properties: "enabled, authorities".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/readermanagement/services/ReaderMapper.java:[30,35] Unmapped target properties: "gdprConsent, marketingConsent, thirdPartySharingConsent, photoURI".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/readermanagement/api/ReaderViewMapper.java:[38,37] Unmapped target property: "quote".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/readermanagement/api/ReaderViewMapper.java:[41,38] Unmapped target properties: "email, fullName". Mapping from Collection element "ReaderDetails readerDetails" to "ReaderView readerView".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/readermanagement/api/ReaderViewMapper.java:[44,37] Unmapped target properties: "email, fullName". Mapping from property "ReaderDetails readerDetails" to "ReaderView readerView".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/usermanagement/services/EditUserMapper.java:[48,30] Unmapped target property: "enabled".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/usermanagement/services/EditUserMapper.java:[53,30] Unmapped target property: "enabled".
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/configuration/SecurityConfig.java:[110,13] authorizeHttpRequests() in org.springframework.security.config.annotation.web.builders.HttpSecurity has been deprecated and marked for removal
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/configuration/SecurityConfig.java:[174,17] and() in org.springframework.security.config.annotation.web.configurers.AuthorizeHttpRequestsConfigurer.AuthorizationManagerRequestMatcherRegistry has been deprecated and marked for removal
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/configuration/SecurityConfig.java:[174,60] oauth2ResourceServer() in org.springframework.security.config.annotation.web.builders.HttpSecurity has been deprecated and marked for removal
+[WARNING] /D:/University/ODSOFT/project/base-project/src/main/java/pt/psoft/g1/psoftg1/configuration/SecurityConfig.java:[174,83] jwt() in org.springframework.security.config.annotation.web.configurers.oauth2.server.resource.OAuth2ResourceServerConfigurer has been deprecated and marked for removal
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ psoft-g1 ---
+[INFO] Copying 2 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ psoft-g1 ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 23 source files with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- pitest:1.30.2:mutationCoverage (default-cli) @ psoft-g1 ---
+[INFO] Root dir is : D:\University\ODSOFT\project\base-project
+[INFO] Found plugin : Default csv report plugin
+[INFO] Found plugin : Default xml report plugin
+[INFO] Found plugin : Log progress during mutation analysis
+[INFO] Found plugin : Default html report plugin
+[INFO] Found plugin : Static initializer code detector plugin
+[INFO] Found plugin : Excluded annotations plugin
+[INFO] Found plugin : Try with resources filter
+[INFO] Found plugin : Inlined finally block filter plugin
+[INFO] Found plugin : Implicit null check filter
+[INFO] Found plugin : Method reference null check filter
+[INFO] Found plugin : For each loop filter
+[INFO] Found plugin : Enum junk filter
+[INFO] Found plugin : Record junk mutation filter
+[INFO] Found plugin : String switch filter
+[INFO] Found plugin : Assertions filter
+[INFO] Found plugin : Enum switch filter
+[INFO] Found plugin : Logging calls filter
+[INFO] Found plugin : Infinite for loop filter
+[INFO] Found plugin : Long running iterator loop filter
+[INFO] Found plugin : For loop counter filter
+[INFO] Found plugin : Kotlin junk mutations filter
+[INFO] Found plugin : Groovy junk mutations filter
+[INFO] Found plugin : Max mutations per class limit
+[INFO] Found plugin : Equals shortcut equivalent mutant filter
+[INFO] Found plugin : Trivial return vals equivalence filter
+[INFO] Found plugin : Filters mutants with line number <= 1
+[INFO] Found plugin : Division by one equivalent mutant filter
+[INFO] Found plugin : Lombok junk mutations filter
+[INFO] Found plugin : Filter mutations to defensive wrappers such as unmodifiableCollection on return or field write
+[INFO] Found plugin : JSpecify nullness filter
+[INFO] Found plugin : Final field null assignment equivalent mutant filter
+[INFO] Found plugin : Mutant export plugin
+[INFO] Found plugin : Auto add java.awt.headless=true to keep keyboard focus on Mac OS
+[INFO] Found plugin : Auto set number of threads based on machine
+[INFO] Found plugin : Automatically add -ea to launch args to enable assertions
+[INFO] Found plugin : Default build verifier
+[INFO] Found plugin : Detect missing JUnit5 plugin
+[INFO] Found plugin : Detect missing TestNG plugin
+[INFO] Found plugin : Detect missing kotlin plugin
+[INFO] Found plugin : Detect missing spring plugin
+[INFO] Found plugin : Default coverage exporter
+[INFO] Found plugin : Basic test statistics
+[INFO] Found shared classpath plugin : Default mutation engine
+[INFO] Found shared classpath plugin : JUnit 5 test framework support
+[INFO] Found shared classpath plugin : JUnit plugin
+[INFO] Found shared classpath plugin : Support for mocking frameworks using javassist
+[INFO] Found shared classpath plugin : Disable JaCoCo
+[INFO] Found shared classpath plugin : Normalise record attributes
+[INFO] Found shared classpath plugin : Reset environment for javassist
+[INFO] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_SWITCH
+[INFO] Adding org.pitest:pitest-junit5-plugin to SUT classpath
+[INFO] Adding org.pitest:pitest to SUT classpath
+[INFO] Auto adding org.junit.platform:junit-platform-launcher:jar:1.10.2 < central (https://repo.maven.apache.org/maven2, default, releases) to classpath.
+[INFO] Mutating from D:\University\ODSOFT\project\base-project\target\classes
+[INFO] Defaulting target classes to match packages in build directory
+[INFO] Defaulting target tests to match packages in test build directory
+[INFO] Replacing properties in argLine -javaagent:C:\\Users\\monrely\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.8\\org.jacoco.agent-0.8.8-runtime.jar=destfile=D:\\University\\ODSOFT\\project\\base-project\\target\\jacoco.exec,excludes=**/*MapperImpl.class:pt/psoft/g1/psoftg1/bootstrapping/**
+mvnw.cmd : 04:21:23 PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before repo
+rting an issue.
+At line:1 char:576
++ ... e-project"; & .\mvnw.cmd clean test-compile org.pitest:pitest-maven:m ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (04:21:23 PIT >>...rting an issue.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+04:21:23 PIT >> INFO : Created 113 mutation test units in pre scan
+04:21:24 PIT >> INFO : Sending 147 test classes to minion
+04:21:24 PIT >> INFO : Sent tests to minion
+04:21:36 PIT >> INFO : MINION : OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes bec
+ause bootstrap classpath has been appended
+04:21:40 PIT >> INFO : Calculated coverage in 16 seconds.
+04:21:40 PIT >> INFO : 0 tests took longer than 2000 ms
+04:21:40 PIT >> INFO : Slowest test ([engine:junit-jupiter]/[class:pt.psoft.g1.psoftg1.PsoftG1ApplicationTests]/[method
+:contextLoads()]) took 474 ms
+04:21:40 PIT >> INFO : Largest test ([engine:junit-jupiter]/[class:pt.psoft.g1.psoftg1.PsoftG1ApplicationTests]/[method
+:contextLoads()]) covered 836 blocks
+04:21:41 PIT >> INFO : Created 61 mutation test units
+04:29:58 PIT >> INFO : Completed in 515 seconds
+/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/================================================================================
+- Mutators
+================================================================================
+> org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+>> Generated 22 Killed 6 (27%)
+> KILLED 6 SURVIVED 10 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 6 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.IncrementsMutator
+>> Generated 2 Killed 1 (50%)
+> KILLED 1 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 1 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+>> Generated 3 Killed 0 (0%)
+> KILLED 0 SURVIVED 2 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 1 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+>> Generated 108 Killed 23 (21%)
+> KILLED 23 SURVIVED 24 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 61 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+>> Generated 17 Killed 5 (29%)
+> KILLED 5 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 12 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+>> Generated 150 Killed 3 (2%)
+> KILLED 3 SURVIVED 14 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 133 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+>> Generated 34 Killed 12 (35%)
+> KILLED 12 SURVIVED 5 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 17 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+>> Generated 115 Killed 21 (18%)
+> KILLED 21 SURVIVED 2 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 92 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+>> Generated 12 Killed 2 (17%)
+> KILLED 2 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 10 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator
+>> Generated 251 Killed 59 (24%)
+> KILLED 59 SURVIVED 6 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 186 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+================================================================================
+- Timings
+================================================================================
+> pre-scan for mutations : < 1 second
+> scan classpath : < 1 second
+> coverage and dependency analysis : 16 seconds
+> build mutation tests : < 1 second
+> run mutation analysis : 8 minutes and 17 seconds
+--------------------------------------------------------------------------------
+> Total  : 8 minutes and 35 seconds
+--------------------------------------------------------------------------------
+> 0 tests took longer than 2000 ms
+> Slowest test ([engine:junit-jupiter]/[class:pt.psoft.g1.psoftg1.PsoftG1ApplicationTests]/[method:contextLoads()]) took 474 ms
+> Largest test ([engine:junit-jupiter]/[class:pt.psoft.g1.psoftg1.PsoftG1ApplicationTests]/[method:contextLoads()]) covered 836 blocks
+================================================================================
+- Statistics
+================================================================================
+>> Line Coverage (for mutated classes only): 517/1770 (29%)
+>> 147 tests examined
+>> Generated 714 mutations Killed 132 (18%)
+>> Mutations with no coverage 519. Test strength 68%
+>> Ran 668 tests (0.94 tests per mutation)
+Enhanced functionality available at https://www.arcmutate.com/
+
+Build messages:- 
+* Project uses Spring, but the Arcmutate Spring plugin is not present. (https://docs.arcmutate.com/docs/spring.html)
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  08:48 min
+[INFO] Finished at: 2026-12-11T04:29:58Z
+[INFO] ------------------------------------------------------------------------

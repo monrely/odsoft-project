@@ -55,6 +55,28 @@ run on the same machine; default settings (all classes, default mutators,
 | Test strength (killed / covered)     | 63.4 % |
 | Run time (whole command, single run) | 12 min 05 s |
 
+### Coverage and mutation, generated code excluded
+
+Excluded from JaCoCo and PIT: Lombok-generated methods (`lombok.config`
+marks them `@Generated`, both tools skip such code), MapStruct `*MapperImpl`
+classes and the demo-data loader `bootstrapping/` (excluded in `pom.xml`).
+PMD unchanged. Same machine and commands as above.
+Evidence: `evidence/17` (`clean verify` log), `evidence/18` (JaCoCo CSV),
+`evidence/19` (PIT log), `evidence/20` (mutation report).
+
+| Metric | Value |
+|---|---|
+| Tests run / passed                       | 102 / 102 |
+| Classes measured by JaCoCo               | 78 (was 139) |
+| Line coverage                            | 28.0 % (481 / 1715) |
+| Branch coverage                          | 20.7 % (111 / 537) |
+| PMD violations / CPD duplications        | 232 / 1 (unchanged) |
+| Mutants generated                        | 714 |
+| Killed / survived / no coverage          | 132 / 63 / 519 |
+| Mutation score (killed / generated)      | 18.5 % |
+| Test strength (killed / covered)         | 67.7 % |
+| PIT run time (whole command, single run) | 8 min 48 s |
+
 ## Improved
 
 *TBD — fill in after each improvement (coverage tooling, CI pipeline, etc.).*
